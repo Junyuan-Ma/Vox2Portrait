@@ -1,0 +1,37 @@
+[
+  {
+    "component": "CMPC implementation",
+    "path": "/home/mjy/CMPC-main/experiments/cmpc/models/fv_transformer.py",
+    "sha256": "a13cc6544c70b475bd9b50d8334c1c2ac152d0b0c7fe9a7c2f1f63dd1ab4370b"
+  },
+  {
+    "component": "U-Net class",
+    "path": "/var/tmp/mjy_voice2visage_new_20261109/sources/Voice2Visage/Voice2Visage/ldm/modules/diffusionmodules/openaimodel.py",
+    "sha256": "62829fc9e23a3aa28578916aa98e808d814d8ebd99447845bfe5eb850c68d3a1"
+  },
+  {
+    "component": "VAE class",
+    "path": "/var/tmp/mjy_voice2visage_new_20261109/sources/Voice2Visage/Voice2Visage/ldm/models/autoencoder.py",
+    "sha256": "19c9d58e6df6d29800011bbbc2deae02179f299fc2821579326b97fcbfce9d41"
+  },
+  {
+    "component": "Training and condition construction",
+    "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/train_diffusion.py",
+    "sha256": "2d2117005257c1605af33ea700fdd2c70ad78b6bdd41a62ef8e13432854763cc"
+  },
+  {
+    "component": "Generation entry",
+    "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/generate_test_faces.py",
+    "sha256": "996e5648c07830aa8b38855582429636c8bc72106e263bf4157c069529430711"
+  },
+  {
+    "component": "Base configuration",
+    "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/config_diffusion_fixed_condition_20261120.yaml",
+    "sha256": "b710419e3d6a58d18a110cd0d88835b67911646f12463ad954a7ec7140a0b9d3"
+  },
+  {
+    "component": "Final configuration",
+    "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/config_diffusion_fixed_condition_arcface_20261120.yaml",
+    "sha256": "9c1dc519248662e544698f07837b33d0f527ce8f08dfaf97d474c1427b89ea87"
+  }
+]

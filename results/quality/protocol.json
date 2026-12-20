@@ -1,0 +1,34 @@
+{
+  "population": {
+    "samples": 10413,
+    "identities": 118,
+    "split": "repeatedly consulted report set"
+  },
+  "inventory_sha256": "2118424a9d092409b30d4fa75ff84ccbf15ff75ef502f1b0969daed46854398b",
+  "extraction_package": "torch-fidelity",
+  "extraction_version": "0.3.0",
+  "frozen_weights": "/home/mjy/.cache/torch/hub/checkpoints/weights-inception-2015-12-05-6726825d.pth",
+  "frozen_weights_sha256": "6726825d0af5f729cebd5821db510b11b1cfad8faad88a03f1befd49fb9129b2",
+  "feature_layer": "2048",
+  "preprocessing": "RGB uint8 Pillow Lanczos 256x256, then official extractor TF-compatible bilinear 299x299 and (x-128)/128",
+  "image_scope": "complete existing image; no face detection filtering, alignment or enhancement",
+  "fid": "full-report images, sample covariance ddof=1; no reference population substitution",
+  "kid": {
+    "subsets": 100,
+    "subset_size": 1000,
+    "degree": 3,
+    "gamma": 0.00048828125,
+    "coef0": 1,
+    "seed": 20261218,
+    "std_scope": "subset Monte Carlo variation, not identity-level or training-seed confidence interval"
+  },
+  "identity_balanced_sensitivity": {
+    "clips_per_identity": 8,
+    "selection_seed": 20261218,
+    "kid_subset_size": 500,
+    "kid_subsets": 100,
+    "fid_reported": false
+  },
+  "precision": "FP32 extraction; TF32 and AMP disabled; official FID/KID formulas",
+  "authorized_scope": "Only existing-image metrics and protocol audit; never train or generate portraits"
+}

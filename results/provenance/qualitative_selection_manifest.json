@@ -1,0 +1,720 @@
+{
+  "schema": "qualitative_selection_v1",
+  "frozen_utc": "2026-12-18T15:56:31.952920+00:00",
+  "retrospective": true,
+  "selection_seed": 20261218,
+  "generation_seeds": "unknown for historical local bulk outputs; selection seed is not a generation seed",
+  "rule": "Rank all 118 identity IDs by SHA256(seed|identity|ID); take first18. Within each, choose the sample with minimum SHA256(seed|sample|ID|index). First6 are the main grid; remaining12 supplemental. No metadata, image appearance or per-sample metric used.",
+  "eligibility": "All report identities; inventory includes all six arms. No detection, gender or score-based filtering; fail on missing asset, never substitute another sample.",
+  "prior_observation": "Aggregate metrics and historical diagnostic outputs were already examined during development; no prospective preregistration claimed. Freeze occurs before this panel assembly and candidate-image inspection.",
+  "inventory_path": "/home/mjy/new_method/aris_assignment/experiments/cmpc_unet_quality_20261218/inventory.json",
+  "inventory_sha256": "2118424a9d092409b30d4fa75ff84ccbf15ff75ef502f1b0969daed46854398b",
+  "population_samples": 10413,
+  "population_identities": 118,
+  "main_samples": 6,
+  "supplement_samples": 12,
+  "rows": [
+    {
+      "selection_position": 0,
+      "panel": "main",
+      "sample_index": 2614,
+      "identity_id": "id01989",
+      "source_video": "/home/mjy/voxceleb2_full/test/mp4/id01989/QgNlXur0wrs/00101.mp4",
+      "assets": {
+        "real_gt": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/generated/voxceleb2_transformer_all_150_eyeblur/faces/test/id01989/QgNlXur0wrs/00101.jpg",
+          "sha256": "ac48f5f2e21257949ec2d94ff07523186387ccd6a565e62c931e75f405d21c2e",
+          "exists": true
+        },
+        "diffusion_base5": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/gen_results/train_1120_diffusion_fixed_condition_lpips0.01_5epoch/generated/test/id01989/002614.png",
+          "sha256": "74da2540dc6cee403b462a819943339c497e8a8ad555c21482edcd7c52c94048",
+          "exists": true
+        },
+        "current_arcface_52337": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/gen_test_results/arcface_final_52337_test_20261205/generated/test/id01989/002614.png",
+          "sha256": "4b7616546c56e330852352002bf918128ed430b034adfb0108e4602aa17b886d",
+          "exists": true
+        },
+        "cmu_voice2face": {
+          "path": "/home/mjy/work_log/baseline_evaluation_20261207/runs/full/cmu_voice2face/generated/id01989/002614.png",
+          "sha256": "e45df86dad5b399c125c78021e2976719f65db367eaf2c9214f3c846fb214813",
+          "exists": true
+        },
+        "face_from_voice_ast": {
+          "path": "/home/mjy/work_log/baseline_evaluation_20261207/runs/full/face_from_voice_ast/generated/id01989/002614.png",
+          "sha256": "5d0162db788c538fdf8bd262a599532f201084313799923abe676eda1c3b2cbe",
+          "exists": true
+        },
+        "voice2visage_random_mask": {
+          "path": "/home/mjy/work_log/voice2visage_random_mask_20261207/full/random/generated/id01989/002614.png",
+          "sha256": "ee9875908868499d8f7514a47d9924647adeaedd503299c5f98761b98cdc9607",
+          "exists": true
+        }
+      }
+    },
+    {
+      "selection_position": 1,
+      "panel": "main",
+      "sample_index": 9656,
+      "identity_id": "id08149",
+      "source_video": "/home/mjy/voxceleb2_full/test/mp4/id08149/t-zurNhQm8A/00055.mp4",
+      "assets": {
+        "real_gt": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/generated/voxceleb2_transformer_all_150_eyeblur/faces/test/id08149/t-zurNhQm8A/00055.jpg",
+          "sha256": "85d3300dee9f20a7c26a1fe17a27370330e17e2f2f503e3631cac204b2ac1eba",
+          "exists": true
+        },
+        "diffusion_base5": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/gen_results/train_1120_diffusion_fixed_condition_lpips0.01_5epoch/generated/test/id08149/009656.png",
+          "sha256": "20b114618e737d990c6156d03f715bfab69465a4127c9f9c9dd8a2be5adaa477",
+          "exists": true
+        },
+        "current_arcface_52337": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/gen_test_results/arcface_final_52337_test_20261205/generated/test/id08149/009656.png",
+          "sha256": "8a9bfdba8f168b5363f800f584aa9d8c27733166c2cbe08f1863e99764c35601",
+          "exists": true
+        },
+        "cmu_voice2face": {
+          "path": "/home/mjy/work_log/baseline_evaluation_20261207/runs/full/cmu_voice2face/generated/id08149/009656.png",
+          "sha256": "9949d879895f69fa5d5e0b81ece4d60f0b56109767c7bd553557310b254c9053",
+          "exists": true
+        },
+        "face_from_voice_ast": {
+          "path": "/home/mjy/work_log/baseline_evaluation_20261207/runs/full/face_from_voice_ast/generated/id08149/009656.png",
+          "sha256": "c3b8a99d33009dbacf434f8c1409b765be884f8c9cba25846e7a1230c343c424",
+          "exists": true
+        },
+        "voice2visage_random_mask": {
+          "path": "/home/mjy/work_log/voice2visage_random_mask_20261207/full/random/generated/id08149/009656.png",
+          "sha256": "922aad4e24f5adcf3dc86d98d412392f465b0ad5fe09dbf8b020225912ed721e",
+          "exists": true
+        }
+      }
+    },
+    {
+      "selection_position": 2,
+      "panel": "main",
+      "sample_index": 4469,
+      "identity_id": "id03382",
+      "source_video": "/home/mjy/voxceleb2_full/test/mp4/id03382/tDUwA-wuug8/00081.mp4",
+      "assets": {
+        "real_gt": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/generated/voxceleb2_transformer_all_150_eyeblur/faces/test/id03382/tDUwA-wuug8/00081.jpg",
+          "sha256": "f4ea1f8bdf9b8fde59e2d7a574fdff336261398add4d90298f41582f6d8e9be6",
+          "exists": true
+        },
+        "diffusion_base5": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/gen_results/train_1120_diffusion_fixed_condition_lpips0.01_5epoch/generated/test/id03382/004469.png",
+          "sha256": "b48e403610e1725ff2a7191ce5042d5aa1a5d3defb341e7899c2386bc6fa18db",
+          "exists": true
+        },
+        "current_arcface_52337": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/gen_test_results/arcface_final_52337_test_20261205/generated/test/id03382/004469.png",
+          "sha256": "2630a7b9c7ec1c53ef61cddb53c926513c7cdd24fbadb052cd34c68a5ee82067",
+          "exists": true
+        },
+        "cmu_voice2face": {
+          "path": "/home/mjy/work_log/baseline_evaluation_20261207/runs/full/cmu_voice2face/generated/id03382/004469.png",
+          "sha256": "ac986db43540201393d654ca4fc34736fb433a4d502d5616aa52e4746eeb3f55",
+          "exists": true
+        },
+        "face_from_voice_ast": {
+          "path": "/home/mjy/work_log/baseline_evaluation_20261207/runs/full/face_from_voice_ast/generated/id03382/004469.png",
+          "sha256": "105c0ff15a5efb2f390f859fd7f88c02347da789cbd5b965eaa1b99e25097eb4",
+          "exists": true
+        },
+        "voice2visage_random_mask": {
+          "path": "/home/mjy/work_log/voice2visage_random_mask_20261207/full/random/generated/id03382/004469.png",
+          "sha256": "a90328e95e077632049dca23aed4c38c7bed22ebd6199a0e8f20d76100bf6a5f",
+          "exists": true
+        }
+      }
+    },
+    {
+      "selection_position": 3,
+      "panel": "main",
+      "sample_index": 967,
+      "identity_id": "id00926",
+      "source_video": "/home/mjy/voxceleb2_full/test/mp4/id00926/bJNDPEKjpUs/00096.mp4",
+      "assets": {
+        "real_gt": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/generated/voxceleb2_transformer_all_150_eyeblur/faces/test/id00926/bJNDPEKjpUs/00096.jpg",
+          "sha256": "c594aec84070ffa20bb3d7bfe5a01fb4bbe64178399c5e59eff15d059ab02a7c",
+          "exists": true
+        },
+        "diffusion_base5": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/gen_results/train_1120_diffusion_fixed_condition_lpips0.01_5epoch/generated/test/id00926/000967.png",
+          "sha256": "46e1e9a0f75472d75b449ae937de358387c4e74ec29f568cd8cb89de7ff92d58",
+          "exists": true
+        },
+        "current_arcface_52337": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/gen_test_results/arcface_final_52337_test_20261205/generated/test/id00926/000967.png",
+          "sha256": "af17efea8b33813f08132c6033c0a1921f78c0ad8da6ad44fc93778064c77d51",
+          "exists": true
+        },
+        "cmu_voice2face": {
+          "path": "/home/mjy/work_log/baseline_evaluation_20261207/runs/full/cmu_voice2face/generated/id00926/000967.png",
+          "sha256": "47468faa625302d31459f9b194b439893b3a15a580cfa5e716b10e07885c2087",
+          "exists": true
+        },
+        "face_from_voice_ast": {
+          "path": "/home/mjy/work_log/baseline_evaluation_20261207/runs/full/face_from_voice_ast/generated/id00926/000967.png",
+          "sha256": "ac60e8ba8b56e7a4d8d394db67da117b88685a2cf2ec39e4d49cdb4c85a0ed07",
+          "exists": true
+        },
+        "voice2visage_random_mask": {
+          "path": "/home/mjy/work_log/voice2visage_random_mask_20261207/full/random/generated/id00926/000967.png",
+          "sha256": "f7695c5ca6e874c5e1bfdf182565622c8a62b09119d026c187d5d7c00c372b58",
+          "exists": true
+        }
+      }
+    },
+    {
+      "selection_position": 4,
+      "panel": "main",
+      "sample_index": 6195,
+      "identity_id": "id04570",
+      "source_video": "/home/mjy/voxceleb2_full/test/mp4/id04570/mwhiZtTZYX0/00280.mp4",
+      "assets": {
+        "real_gt": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/generated/voxceleb2_transformer_all_150_eyeblur/faces/test/id04570/mwhiZtTZYX0/00280.jpg",
+          "sha256": "1cefee181370f1704aa0d05016855624ef3b5dba967215521b57ccac0d13bc28",
+          "exists": true
+        },
+        "diffusion_base5": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/gen_results/train_1120_diffusion_fixed_condition_lpips0.01_5epoch/generated/test/id04570/006195.png",
+          "sha256": "ef35f022e9bfd666c44e58eb79e0dece8d616463ba80f76c15b17c0262ac2635",
+          "exists": true
+        },
+        "current_arcface_52337": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/gen_test_results/arcface_final_52337_test_20261205/generated/test/id04570/006195.png",
+          "sha256": "01c0ec636e9d8f6d6d08a613b173634f5abb7851982cf7c33a4616b028942b7f",
+          "exists": true
+        },
+        "cmu_voice2face": {
+          "path": "/home/mjy/work_log/baseline_evaluation_20261207/runs/full/cmu_voice2face/generated/id04570/006195.png",
+          "sha256": "e8bb6db467b1d6934fdd9cfc67619db8d0a7bae98a99891259d84366b150248c",
+          "exists": true
+        },
+        "face_from_voice_ast": {
+          "path": "/home/mjy/work_log/baseline_evaluation_20261207/runs/full/face_from_voice_ast/generated/id04570/006195.png",
+          "sha256": "d1ea58a51ab2e8c90422ca08b4e37dedc531f91f4b49f9a15a6b7923c28fd775",
+          "exists": true
+        },
+        "voice2visage_random_mask": {
+          "path": "/home/mjy/work_log/voice2visage_random_mask_20261207/full/random/generated/id04570/006195.png",
+          "sha256": "68ab0eae76872b24faf67d2360f72a17aaf97c4bec24d49d180a2420ea19588b",
+          "exists": true
+        }
+      }
+    },
+    {
+      "selection_position": 5,
+      "panel": "main",
+      "sample_index": 3762,
+      "identity_id": "id02577",
+      "source_video": "/home/mjy/voxceleb2_full/test/mp4/id02577/w_dqTRFcWm8/00148.mp4",
+      "assets": {
+        "real_gt": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/generated/voxceleb2_transformer_all_150_eyeblur/faces/test/id02577/w_dqTRFcWm8/00148.jpg",
+          "sha256": "edeea9a9fce66d96a20342764386b1fe2d9266d13b9233f730fe6481db66b5be",
+          "exists": true
+        },
+        "diffusion_base5": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/gen_results/train_1120_diffusion_fixed_condition_lpips0.01_5epoch/generated/test/id02577/003762.png",
+          "sha256": "e1ca583a2a9958c163780deca55e81ed08a6ba680670649bfcf09adb38f59b1c",
+          "exists": true
+        },
+        "current_arcface_52337": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/gen_test_results/arcface_final_52337_test_20261205/generated/test/id02577/003762.png",
+          "sha256": "da5028bd71a586385d0e1aa34191c99f003ce20b4cf135b69593496ec12465cd",
+          "exists": true
+        },
+        "cmu_voice2face": {
+          "path": "/home/mjy/work_log/baseline_evaluation_20261207/runs/full/cmu_voice2face/generated/id02577/003762.png",
+          "sha256": "484ee6dad4d4b52cb23059d1094aadcaeb485213a6dee6544b0d8218d7ae4bef",
+          "exists": true
+        },
+        "face_from_voice_ast": {
+          "path": "/home/mjy/work_log/baseline_evaluation_20261207/runs/full/face_from_voice_ast/generated/id02577/003762.png",
+          "sha256": "e7ced4f1b7ab673ca12d1fa601ea7cd370b8ee45d8e66255f70dab34944267c4",
+          "exists": true
+        },
+        "voice2visage_random_mask": {
+          "path": "/home/mjy/work_log/voice2visage_random_mask_20261207/full/random/generated/id02577/003762.png",
+          "sha256": "d3ab9859646d29c9491dde58d5e509b4752e0c0f3d01a2db6cd7c3aeb26ec9ad",
+          "exists": true
+        }
+      }
+    },
+    {
+      "selection_position": 6,
+      "panel": "supplement",
+      "sample_index": 6069,
+      "identity_id": "id04536",
+      "source_video": "/home/mjy/voxceleb2_full/test/mp4/id04536/KIM4zUHxBJk/00305.mp4",
+      "assets": {
+        "real_gt": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/generated/voxceleb2_transformer_all_150_eyeblur/faces/test/id04536/KIM4zUHxBJk/00305.jpg",
+          "sha256": "3f1547494befa7f461193287ec3dd797929a7a3492b2b005e3d3dfa57a08dfbd",
+          "exists": true
+        },
+        "diffusion_base5": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/gen_results/train_1120_diffusion_fixed_condition_lpips0.01_5epoch/generated/test/id04536/006069.png",
+          "sha256": "04a14b9acb9a1e542afd7a5e438263ba49c9ae23f5f6242bfae9a4493705758e",
+          "exists": true
+        },
+        "current_arcface_52337": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/gen_test_results/arcface_final_52337_test_20261205/generated/test/id04536/006069.png",
+          "sha256": "673baba10e56b091f09c2847bc6ff5daf5152b5a50be25d473cfc2e552461797",
+          "exists": true
+        },
+        "cmu_voice2face": {
+          "path": "/home/mjy/work_log/baseline_evaluation_20261207/runs/full/cmu_voice2face/generated/id04536/006069.png",
+          "sha256": "4acc885eeb9ebe90bc7f86951aa0d4326f705b6c7fb3abbf2f99d2fcefdea1de",
+          "exists": true
+        },
+        "face_from_voice_ast": {
+          "path": "/home/mjy/work_log/baseline_evaluation_20261207/runs/full/face_from_voice_ast/generated/id04536/006069.png",
+          "sha256": "31dc77fc31b1d9a953209e4a36d38774538439045316e8a1c724018fcd3b8c52",
+          "exists": true
+        },
+        "voice2visage_random_mask": {
+          "path": "/home/mjy/work_log/voice2visage_random_mask_20261207/full/random/generated/id04536/006069.png",
+          "sha256": "40993820d436f7fe3b43223526ea3c0371699e293d77bb0da84a5d7eedea700a",
+          "exists": true
+        }
+      }
+    },
+    {
+      "selection_position": 7,
+      "panel": "supplement",
+      "sample_index": 4303,
+      "identity_id": "id03178",
+      "source_video": "/home/mjy/voxceleb2_full/test/mp4/id03178/bBbhjxpbUiE/00186.mp4",
+      "assets": {
+        "real_gt": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/generated/voxceleb2_transformer_all_150_eyeblur/faces/test/id03178/bBbhjxpbUiE/00186.jpg",
+          "sha256": "6509ff9f5d52c5c4c9b9bd8a93fc4a66f09572e1e3a2852025ad03596a3cad61",
+          "exists": true
+        },
+        "diffusion_base5": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/gen_results/train_1120_diffusion_fixed_condition_lpips0.01_5epoch/generated/test/id03178/004303.png",
+          "sha256": "689680954f53026da3c480c36bfa5a1ef55eaf50dddc8e978662a0f80290c76f",
+          "exists": true
+        },
+        "current_arcface_52337": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/gen_test_results/arcface_final_52337_test_20261205/generated/test/id03178/004303.png",
+          "sha256": "f62d35282834109c88c4ee6a4e508dc6165b3d39a8bbc0c7415349d2eeaa1dee",
+          "exists": true
+        },
+        "cmu_voice2face": {
+          "path": "/home/mjy/work_log/baseline_evaluation_20261207/runs/full/cmu_voice2face/generated/id03178/004303.png",
+          "sha256": "87febadd51ef329f80b6e55ab91426ca2f5d675a678d10b931398deedca3173d",
+          "exists": true
+        },
+        "face_from_voice_ast": {
+          "path": "/home/mjy/work_log/baseline_evaluation_20261207/runs/full/face_from_voice_ast/generated/id03178/004303.png",
+          "sha256": "0925e74ec49c9053fb9abc4a60ce4cce0b42d9413d71e20c60767d4575f455a0",
+          "exists": true
+        },
+        "voice2visage_random_mask": {
+          "path": "/home/mjy/work_log/voice2visage_random_mask_20261207/full/random/generated/id03178/004303.png",
+          "sha256": "96d799fac7d5a0f89e2c339d6a0e8d85cf6f0dda6235997ea981a5e1dcd5fb11",
+          "exists": true
+        }
+      }
+    },
+    {
+      "selection_position": 8,
+      "panel": "supplement",
+      "sample_index": 9687,
+      "identity_id": "id08374",
+      "source_video": "/home/mjy/voxceleb2_full/test/mp4/id08374/L_7ejTiGyb0/00174.mp4",
+      "assets": {
+        "real_gt": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/generated/voxceleb2_transformer_all_150_eyeblur/faces/test/id08374/L_7ejTiGyb0/00174.jpg",
+          "sha256": "007cf1f95cf7403945e898484650f915890333d51019c3f29783c97282a3a984",
+          "exists": true
+        },
+        "diffusion_base5": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/gen_results/train_1120_diffusion_fixed_condition_lpips0.01_5epoch/generated/test/id08374/009687.png",
+          "sha256": "c1ac4a6a7308189f5ae59af5dc479a4e349163138ee95e0bdeb71cc573013280",
+          "exists": true
+        },
+        "current_arcface_52337": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/gen_test_results/arcface_final_52337_test_20261205/generated/test/id08374/009687.png",
+          "sha256": "ca0b861e9b60e34879e34e63383c7ba7dde6d1cf523d970dc56aa5eaded9a3e4",
+          "exists": true
+        },
+        "cmu_voice2face": {
+          "path": "/home/mjy/work_log/baseline_evaluation_20261207/runs/full/cmu_voice2face/generated/id08374/009687.png",
+          "sha256": "4d890d5ed9ea7969c5b1e8074e6b2ab6751e2a0b45f6c7cd20e5529b7a94d806",
+          "exists": true
+        },
+        "face_from_voice_ast": {
+          "path": "/home/mjy/work_log/baseline_evaluation_20261207/runs/full/face_from_voice_ast/generated/id08374/009687.png",
+          "sha256": "b37b31d313382cb15aba931ddad6aab72e88aee89d07f2d8ef243ff1ea1ff0d4",
+          "exists": true
+        },
+        "voice2visage_random_mask": {
+          "path": "/home/mjy/work_log/voice2visage_random_mask_20261207/full/random/generated/id08374/009687.png",
+          "sha256": "05199a423a90ab18c58d1fff41d50fbd92964a6b30dbc8ed2bb6a28f01093cbb",
+          "exists": true
+        }
+      }
+    },
+    {
+      "selection_position": 9,
+      "panel": "supplement",
+      "sample_index": 4671,
+      "identity_id": "id03677",
+      "source_video": "/home/mjy/voxceleb2_full/test/mp4/id03677/YuT4rVopp98/00112.mp4",
+      "assets": {
+        "real_gt": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/generated/voxceleb2_transformer_all_150_eyeblur/faces/test/id03677/YuT4rVopp98/00112.jpg",
+          "sha256": "0737ad4948a63c92f19d32d051d490257984dbadb11f6d3b14790d5b0dba09bf",
+          "exists": true
+        },
+        "diffusion_base5": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/gen_results/train_1120_diffusion_fixed_condition_lpips0.01_5epoch/generated/test/id03677/004671.png",
+          "sha256": "b2950ce9622ea3bc0a00280fbf84066d42a70c3bb70f5a3c5aea917336cf8f7c",
+          "exists": true
+        },
+        "current_arcface_52337": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/gen_test_results/arcface_final_52337_test_20261205/generated/test/id03677/004671.png",
+          "sha256": "c65b25c61382a806faee312e9b75025ef22d61a9c1f5c5fe3c0f35daaa282ebf",
+          "exists": true
+        },
+        "cmu_voice2face": {
+          "path": "/home/mjy/work_log/baseline_evaluation_20261207/runs/full/cmu_voice2face/generated/id03677/004671.png",
+          "sha256": "e4133b57bfd4e9758ac9a2520a48742cfb1e8724eadcd9b8683ce9b860637951",
+          "exists": true
+        },
+        "face_from_voice_ast": {
+          "path": "/home/mjy/work_log/baseline_evaluation_20261207/runs/full/face_from_voice_ast/generated/id03677/004671.png",
+          "sha256": "12ab0ff7a3dc8db680f097f201a0d1fd7de432df933fa1e53d232baff9f2d877",
+          "exists": true
+        },
+        "voice2visage_random_mask": {
+          "path": "/home/mjy/work_log/voice2visage_random_mask_20261207/full/random/generated/id03677/004671.png",
+          "sha256": "b0c3a576351bcfc1556e3e74ebe1afde17561ec7e19baa2d41768a3814953523",
+          "exists": true
+        }
+      }
+    },
+    {
+      "selection_position": 10,
+      "panel": "supplement",
+      "sample_index": 7085,
+      "identity_id": "id05202",
+      "source_video": "/home/mjy/voxceleb2_full/test/mp4/id05202/2gnLcAbAoSc/00002.mp4",
+      "assets": {
+        "real_gt": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/generated/voxceleb2_transformer_all_150_eyeblur/faces/test/id05202/2gnLcAbAoSc/00002.jpg",
+          "sha256": "b21e5fa734452e6cea2eb9d1b8e3fa2215fdd5382617464085fa97056401813c",
+          "exists": true
+        },
+        "diffusion_base5": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/gen_results/train_1120_diffusion_fixed_condition_lpips0.01_5epoch/generated/test/id05202/007085.png",
+          "sha256": "9b20d98d5584a13db02018f87394af51b6e0fa2c7aa6e4218dd847d919df5dd0",
+          "exists": true
+        },
+        "current_arcface_52337": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/gen_test_results/arcface_final_52337_test_20261205/generated/test/id05202/007085.png",
+          "sha256": "834f02a4a060327df685ab9f25113c7483a05b484bae6b350f0d30a542c679ef",
+          "exists": true
+        },
+        "cmu_voice2face": {
+          "path": "/home/mjy/work_log/baseline_evaluation_20261207/runs/full/cmu_voice2face/generated/id05202/007085.png",
+          "sha256": "25f61c7bbd70a07fdd1d6959d5e0bd63fbd21d9963731391df5f40bbf0108124",
+          "exists": true
+        },
+        "face_from_voice_ast": {
+          "path": "/home/mjy/work_log/baseline_evaluation_20261207/runs/full/face_from_voice_ast/generated/id05202/007085.png",
+          "sha256": "562be45ac62cdb490ab11c4a17d2c72c5316b65675636568a7950864021cf703",
+          "exists": true
+        },
+        "voice2visage_random_mask": {
+          "path": "/home/mjy/work_log/voice2visage_random_mask_20261207/full/random/generated/id05202/007085.png",
+          "sha256": "848a4f661f4daeff648e28f3449c526ff8abfabb5d3c6e533dba153b02895bc0",
+          "exists": true
+        }
+      }
+    },
+    {
+      "selection_position": 11,
+      "panel": "supplement",
+      "sample_index": 5091,
+      "identity_id": "id03980",
+      "source_video": "/home/mjy/voxceleb2_full/test/mp4/id03980/F8hmapLQjgw/00025.mp4",
+      "assets": {
+        "real_gt": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/generated/voxceleb2_transformer_all_150_eyeblur/faces/test/id03980/F8hmapLQjgw/00025.jpg",
+          "sha256": "1e85514672848c6efc571d4de4f7d9c680cf538b2ef3809a6a8fb800b201d6ed",
+          "exists": true
+        },
+        "diffusion_base5": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/gen_results/train_1120_diffusion_fixed_condition_lpips0.01_5epoch/generated/test/id03980/005091.png",
+          "sha256": "6eba466c13b639c8fdf9d25841885219019e05819cf6321ca579a091adaf50ab",
+          "exists": true
+        },
+        "current_arcface_52337": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/gen_test_results/arcface_final_52337_test_20261205/generated/test/id03980/005091.png",
+          "sha256": "e7d56b001939ab47f1dfefecf579626bedb32c0819912561aeaac648899e87aa",
+          "exists": true
+        },
+        "cmu_voice2face": {
+          "path": "/home/mjy/work_log/baseline_evaluation_20261207/runs/full/cmu_voice2face/generated/id03980/005091.png",
+          "sha256": "5f0628ffcef615c8ff343b879bf762ecfda437a1578fde8086c91507f3e2a482",
+          "exists": true
+        },
+        "face_from_voice_ast": {
+          "path": "/home/mjy/work_log/baseline_evaluation_20261207/runs/full/face_from_voice_ast/generated/id03980/005091.png",
+          "sha256": "05c4d655d1f5882a710eacad7b2d7ea5920a32631bee2b8aa932be7402228807",
+          "exists": true
+        },
+        "voice2visage_random_mask": {
+          "path": "/home/mjy/work_log/voice2visage_random_mask_20261207/full/random/generated/id03980/005091.png",
+          "sha256": "568337ab05f2d67c08d8a5de085e016c5295deaea26208bd0df1e2e418b2977d",
+          "exists": true
+        }
+      }
+    },
+    {
+      "selection_position": 12,
+      "panel": "supplement",
+      "sample_index": 5184,
+      "identity_id": "id04006",
+      "source_video": "/home/mjy/voxceleb2_full/test/mp4/id04006/RrLYbQH3mYQ/00135.mp4",
+      "assets": {
+        "real_gt": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/generated/voxceleb2_transformer_all_150_eyeblur/faces/test/id04006/RrLYbQH3mYQ/00135.jpg",
+          "sha256": "aa376b80d0b20aeace255df229f902753bc036e7179d570d343f88496cf0d820",
+          "exists": true
+        },
+        "diffusion_base5": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/gen_results/train_1120_diffusion_fixed_condition_lpips0.01_5epoch/generated/test/id04006/005184.png",
+          "sha256": "787af868f4f0678ba208dfc9c1983ac1dd94e48105bce74da083507ddced21ac",
+          "exists": true
+        },
+        "current_arcface_52337": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/gen_test_results/arcface_final_52337_test_20261205/generated/test/id04006/005184.png",
+          "sha256": "e1363df7e4b4e67c29b2ffc63e925dfd24e22381c5c307d0222cf1666e6c3632",
+          "exists": true
+        },
+        "cmu_voice2face": {
+          "path": "/home/mjy/work_log/baseline_evaluation_20261207/runs/full/cmu_voice2face/generated/id04006/005184.png",
+          "sha256": "1c8d7fc56f2b9e58eb835c59a8895eb5db3e0da96733def2a2a6eca911bfa2b2",
+          "exists": true
+        },
+        "face_from_voice_ast": {
+          "path": "/home/mjy/work_log/baseline_evaluation_20261207/runs/full/face_from_voice_ast/generated/id04006/005184.png",
+          "sha256": "e698564fae37ca8ee5ef233aaab57fff090c16fed5d0183d04e44b4e89f9b785",
+          "exists": true
+        },
+        "voice2visage_random_mask": {
+          "path": "/home/mjy/work_log/voice2visage_random_mask_20261207/full/random/generated/id04006/005184.png",
+          "sha256": "8c1925fad2c0828c5ceca84720fd46c46858ce0253924e16fb01b8239a324dd6",
+          "exists": true
+        }
+      }
+    },
+    {
+      "selection_position": 13,
+      "panel": "supplement",
+      "sample_index": 8112,
+      "identity_id": "id06692",
+      "source_video": "/home/mjy/voxceleb2_full/test/mp4/id06692/2ptBBNIZXtI/00043.mp4",
+      "assets": {
+        "real_gt": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/generated/voxceleb2_transformer_all_150_eyeblur/faces/test/id06692/2ptBBNIZXtI/00043.jpg",
+          "sha256": "52d3aaee67f65f153a5f85ef7ed7b2e95ea84a1f89aef799585862deab1c9a02",
+          "exists": true
+        },
+        "diffusion_base5": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/gen_results/train_1120_diffusion_fixed_condition_lpips0.01_5epoch/generated/test/id06692/008112.png",
+          "sha256": "649805cf763b1c51369d5debfda49a08e68d2fe5b8691874065cd45f856bedd9",
+          "exists": true
+        },
+        "current_arcface_52337": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/gen_test_results/arcface_final_52337_test_20261205/generated/test/id06692/008112.png",
+          "sha256": "97a21d20b163e1a134e55374e9150038092b62823778b4c48e47d0cd27d5f07a",
+          "exists": true
+        },
+        "cmu_voice2face": {
+          "path": "/home/mjy/work_log/baseline_evaluation_20261207/runs/full/cmu_voice2face/generated/id06692/008112.png",
+          "sha256": "2934c92f7f6339fd0ebd9609b79f37a5ddb27ab3d3b28166487f7240abb3bc0e",
+          "exists": true
+        },
+        "face_from_voice_ast": {
+          "path": "/home/mjy/work_log/baseline_evaluation_20261207/runs/full/face_from_voice_ast/generated/id06692/008112.png",
+          "sha256": "5f7787252c9af5906167957839a34e14892994d4c457ce235ce692ffb1cfe371",
+          "exists": true
+        },
+        "voice2visage_random_mask": {
+          "path": "/home/mjy/work_log/voice2visage_random_mask_20261207/full/random/generated/id06692/008112.png",
+          "sha256": "ae05ad77bef21aa24519e77a62c3cfc26c96baf27bcc993b091b05c1a35df26b",
+          "exists": true
+        }
+      }
+    },
+    {
+      "selection_position": 14,
+      "panel": "supplement",
+      "sample_index": 6435,
+      "identity_id": "id04657",
+      "source_video": "/home/mjy/voxceleb2_full/test/mp4/id04657/noCOJeNKpOM/00352.mp4",
+      "assets": {
+        "real_gt": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/generated/voxceleb2_transformer_all_150_eyeblur/faces/test/id04657/noCOJeNKpOM/00352.jpg",
+          "sha256": "24d5f14252edc1ad8b8a0d9ae9b0d9027077799262b8fcf0ba2d427445c4a476",
+          "exists": true
+        },
+        "diffusion_base5": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/gen_results/train_1120_diffusion_fixed_condition_lpips0.01_5epoch/generated/test/id04657/006435.png",
+          "sha256": "fc1e38db256db9ee6a6d40b2d3f45c8530de7b704e807256f16312067c9a9a9e",
+          "exists": true
+        },
+        "current_arcface_52337": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/gen_test_results/arcface_final_52337_test_20261205/generated/test/id04657/006435.png",
+          "sha256": "b8294508e17da795623f26c1cb3dc1b14a19866dc30b7235be49b841da32c177",
+          "exists": true
+        },
+        "cmu_voice2face": {
+          "path": "/home/mjy/work_log/baseline_evaluation_20261207/runs/full/cmu_voice2face/generated/id04657/006435.png",
+          "sha256": "8f6e73ffea8c0e61829ee6f85aec4c1272132da7a41030b3c18d070e317c5ca3",
+          "exists": true
+        },
+        "face_from_voice_ast": {
+          "path": "/home/mjy/work_log/baseline_evaluation_20261207/runs/full/face_from_voice_ast/generated/id04657/006435.png",
+          "sha256": "a0cec121c09c7b81ed7bfff417fd3827c52f4a9bb5020ba6450cc821e3f99f71",
+          "exists": true
+        },
+        "voice2visage_random_mask": {
+          "path": "/home/mjy/work_log/voice2visage_random_mask_20261207/full/random/generated/id04657/006435.png",
+          "sha256": "795e4d5659d2f1f152745c737ec2131aeb7a909933d6ec5660062df09d2f1f7c",
+          "exists": true
+        }
+      }
+    },
+    {
+      "selection_position": 15,
+      "panel": "supplement",
+      "sample_index": 3299,
+      "identity_id": "id02465",
+      "source_video": "/home/mjy/voxceleb2_full/test/mp4/id02465/1gdoIGJ_37w/00015.mp4",
+      "assets": {
+        "real_gt": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/generated/voxceleb2_transformer_all_150_eyeblur/faces/test/id02465/1gdoIGJ_37w/00015.jpg",
+          "sha256": "e13eeadffa45d899124cc0c1bcb3db0146bd3bae22e7d5bedc1af2deb42f74b4",
+          "exists": true
+        },
+        "diffusion_base5": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/gen_results/train_1120_diffusion_fixed_condition_lpips0.01_5epoch/generated/test/id02465/003299.png",
+          "sha256": "2e8adb59c9c958459a7d5cbdb9dd1c94258b3ba17f3d6bc38024b4d455cc4828",
+          "exists": true
+        },
+        "current_arcface_52337": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/gen_test_results/arcface_final_52337_test_20261205/generated/test/id02465/003299.png",
+          "sha256": "42203da5fa08ad619d6c9d80910cc1a6611bb490edc5efaaec091fa65fa966d7",
+          "exists": true
+        },
+        "cmu_voice2face": {
+          "path": "/home/mjy/work_log/baseline_evaluation_20261207/runs/full/cmu_voice2face/generated/id02465/003299.png",
+          "sha256": "9fcb3271e29400a723cd39c6361e21d17e7607f10c61660ce79bc1855da05866",
+          "exists": true
+        },
+        "face_from_voice_ast": {
+          "path": "/home/mjy/work_log/baseline_evaluation_20261207/runs/full/face_from_voice_ast/generated/id02465/003299.png",
+          "sha256": "ca10beedbca1ab46f210e8cf37067701d37cb93e93d9d78d6c504ebbbdb7c9b9",
+          "exists": true
+        },
+        "voice2visage_random_mask": {
+          "path": "/home/mjy/work_log/voice2visage_random_mask_20261207/full/random/generated/id02465/003299.png",
+          "sha256": "3d7e4e4b979dc4ab6638a34088cbe5b71f9d290c8b327eaa81b99f5ee2247594",
+          "exists": true
+        }
+      }
+    },
+    {
+      "selection_position": 16,
+      "panel": "supplement",
+      "sample_index": 1630,
+      "identity_id": "id01333",
+      "source_video": "/home/mjy/voxceleb2_full/test/mp4/id01333/QVpsqfA2Mu4/00171.mp4",
+      "assets": {
+        "real_gt": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/generated/voxceleb2_transformer_all_150_eyeblur/faces/test/id01333/QVpsqfA2Mu4/00171.jpg",
+          "sha256": "ad170038dd745c69682ce99b6d2f25b7907f15f746a5c0015677751353f53e3c",
+          "exists": true
+        },
+        "diffusion_base5": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/gen_results/train_1120_diffusion_fixed_condition_lpips0.01_5epoch/generated/test/id01333/001630.png",
+          "sha256": "c27502ad872e4dc96b23e52039a9b66c6632b50f37830e0c23326c21ef2c54bb",
+          "exists": true
+        },
+        "current_arcface_52337": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/gen_test_results/arcface_final_52337_test_20261205/generated/test/id01333/001630.png",
+          "sha256": "155d91ec98f2fe83048a9be42e2e03425e8fa561b866c4cc73a177051fcec8fd",
+          "exists": true
+        },
+        "cmu_voice2face": {
+          "path": "/home/mjy/work_log/baseline_evaluation_20261207/runs/full/cmu_voice2face/generated/id01333/001630.png",
+          "sha256": "3a5aac5a6cd3a9e68fdae56b204467af968f78ce8d7ee509d6696a8bc4681cd9",
+          "exists": true
+        },
+        "face_from_voice_ast": {
+          "path": "/home/mjy/work_log/baseline_evaluation_20261207/runs/full/face_from_voice_ast/generated/id01333/001630.png",
+          "sha256": "ac969e12ff96a99d06ab088685faf66b38786855c2a8ee9ac86cf30b23138283",
+          "exists": true
+        },
+        "voice2visage_random_mask": {
+          "path": "/home/mjy/work_log/voice2visage_random_mask_20261207/full/random/generated/id01333/001630.png",
+          "sha256": "d639b5f0598ea8a847dbf363c9d460696149c190a1aa48a97c682fe6f486bf55",
+          "exists": true
+        }
+      }
+    },
+    {
+      "selection_position": 17,
+      "panel": "supplement",
+      "sample_index": 3965,
+      "identity_id": "id02745",
+      "source_video": "/home/mjy/voxceleb2_full/test/mp4/id02745/_wTS4RYObd0/00068.mp4",
+      "assets": {
+        "real_gt": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/generated/voxceleb2_transformer_all_150_eyeblur/faces/test/id02745/_wTS4RYObd0/00068.jpg",
+          "sha256": "403c768d1eec84d989685f847b2faa2934ba19a0c94c0baa9dfc9393fef15f44",
+          "exists": true
+        },
+        "diffusion_base5": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/gen_results/train_1120_diffusion_fixed_condition_lpips0.01_5epoch/generated/test/id02745/003965.png",
+          "sha256": "8e43f051495fb3d4eb3ddddeb23dacf11d28682938a49de9701c9f1a12c03553",
+          "exists": true
+        },
+        "current_arcface_52337": {
+          "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/gen_test_results/arcface_final_52337_test_20261205/generated/test/id02745/003965.png",
+          "sha256": "e9bd3324ec35acea57dd77ac6f1e75a54b89932eb9f3ad18c42a85d4c3a64c14",
+          "exists": true
+        },
+        "cmu_voice2face": {
+          "path": "/home/mjy/work_log/baseline_evaluation_20261207/runs/full/cmu_voice2face/generated/id02745/003965.png",
+          "sha256": "732ff9e97d12b7b0dc80ea7cfa8424f4d3e9e569b9ea51c0b3cdad893d58e24e",
+          "exists": true
+        },
+        "face_from_voice_ast": {
+          "path": "/home/mjy/work_log/baseline_evaluation_20261207/runs/full/face_from_voice_ast/generated/id02745/003965.png",
+          "sha256": "be0bf5d80e1d95f6a374b5f0063db6619a4cfd84ae4643a6d26126dcf558c9d8",
+          "exists": true
+        },
+        "voice2visage_random_mask": {
+          "path": "/home/mjy/work_log/voice2visage_random_mask_20261207/full/random/generated/id02745/003965.png",
+          "sha256": "52698d522a7ccf257d3b3078ed33d04607145cbedc27ba6e776a93116f058a0a",
+          "exists": true
+        }
+      }
+    }
+  ]
+}

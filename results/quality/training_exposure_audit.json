@@ -1,0 +1,57 @@
+{
+  "source": "/home/mjy/work_log/baseline_evaluation_20261207/facepp_comparison_20261207/training_data_overlap_audit.json",
+  "source_sha256": "ea88040910a8f45281f908459d8fb4d63f1bbc077b30e8eca139b2560856179d",
+  "cmu_potential_overlap": [
+    {
+      "identity_id": "id03178",
+      "name": "Goran_Visnjic",
+      "vox1_id": "id10345",
+      "author_name": "Goran_Visnjic",
+      "cmu_config_group": "potential_train_overlap",
+      "in_facepp100": true,
+      "evidence_level": "potential: Vox1 name match + F-Z config; actual checkpoint training membership not embedded; filtering may exclude identities"
+    },
+    {
+      "identity_id": "id05459",
+      "name": "Malin_Akerman",
+      "vox1_id": "id10723",
+      "author_name": "Malin_Akerman",
+      "cmu_config_group": "potential_train_overlap",
+      "in_facepp100": true,
+      "evidence_level": "potential: Vox1 name match + F-Z config; actual checkpoint training membership not embedded; filtering may exclude identities"
+    },
+    {
+      "identity_id": "id05594",
+      "name": "Maria_Canals_Barrera",
+      "vox1_id": "id10736",
+      "author_name": "Maria_Canals-Barrera",
+      "cmu_config_group": "potential_train_overlap",
+      "in_facepp100": true,
+      "evidence_level": "potential: Vox1 name match + F-Z config; actual checkpoint training membership not embedded; filtering may exclude identities"
+    },
+    {
+      "identity_id": "id05654",
+      "name": "Mario_Lopez",
+      "vox1_id": "id10746",
+      "author_name": "Mario_Lopez",
+      "cmu_config_group": "potential_train_overlap",
+      "in_facepp100": true,
+      "evidence_level": "potential: Vox1 name match + F-Z config; actual checkpoint training membership not embedded; filtering may exclude identities"
+    },
+    {
+      "identity_id": "id08374",
+      "name": "T._J._Miller",
+      "vox1_id": "id11135",
+      "author_name": "T.J._Miller",
+      "cmu_config_group": "potential_train_overlap",
+      "in_facepp100": false,
+      "evidence_level": "potential: Vox1 name match + F-Z config; actual checkpoint training membership not embedded; filtering may exclude identities"
+    }
+  ],
+  "cmu_exact_training_membership": "unknown; name/config evidence only",
+  "ast_exact_training_membership": "unknown; not resolved by checkpoint tensor shapes",
+  "local_cmpc_dev_test_overlap": 0,
+  "local_dev_test_overlap_source": "independently counted in experiment_audit/cmpc_unet_20261218/audit_verification.json",
+  "local_pretrained_vae_face_encoder_training_membership": "not established; separate from local paired dev/test split",
+  "recommendation": "Retain public-checkpoint transfer-reference labels. Removing potential CMU overlap is sensitivity only and cannot prove a clean unseen-ID subset."
+}

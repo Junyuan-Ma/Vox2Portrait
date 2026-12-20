@@ -1,0 +1,24 @@
+{
+  "test_rows": 10413,
+  "controlled": {
+    "identities": 8,
+    "cross_video_clips_per_id": 2,
+    "noise_seeds": [
+      1701,
+      2903
+    ],
+    "cases": 32
+  },
+  "heldout": {
+    "identities": 118,
+    "cross_video_clips_per_id": 2,
+    "noise_seeds": [
+      1701
+    ],
+    "cases": 236
+  },
+  "case_count_per_model": 268,
+  "selection_preexisting": "20261202 strict-cross-YouTube teacher-check selection; fixed before this finetune completed; inherited historical detection-valid subset; not a random full-data audit",
+  "GT_is_generation_condition": false,
+  "scope": "Diagnostic subset, not full10413 benchmark"
+}

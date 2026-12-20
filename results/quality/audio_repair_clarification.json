@@ -1,0 +1,44 @@
+{
+  "scope": "Documentation clarification; no new network inference, image generation or training.",
+  "internal_stage1_stage2_consistency": {
+    "status": "repaired and verified",
+    "preprocessing": "cmpc_zscore_v1",
+    "audio_samples": 96,
+    "exact_match_to": "dataloader_transformer.load_audio_feature(path,128,512)",
+    "passed": true,
+    "bank": {
+      "path": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/pretrained/condition_fixed_20261120/face_bank_dev.pth.tar",
+      "sha256": "0e43d22041d1cf532a609dae30decaf5ed833cf2a03ca7325f82580544640c8c",
+      "rows": 418702,
+      "identities": 5994,
+      "num_cluster": [
+        1000,
+        1500,
+        2000
+      ],
+      "same_image_samples": 96,
+      "cosine_min": 0.9999998807907104,
+      "row_order_verified": true,
+      "test_identities_excluded": true
+    },
+    "cmpc_state_sha256": "f9f2e0b8c972c8586f3725bda631459b6ae0952886b390efc1323732b3a75967"
+  },
+  "completed_training": {
+    "corrected_base5_steps": 130840,
+    "corrected_arcface_extra_steps": 52337,
+    "both_logs_record_verified_conditioning_protocol": true
+  },
+  "cross_method_audio_comparison": {
+    "compared_methods": "Corrected local CMPC diffusion versus external CMU/AST/V2V native pipelines",
+    "meaning": "Window/crop/padding/VAD/normalization differ between methods. This is not evidence that the local CMPC-to-diffusion preprocessing repair failed. Native frontend differences are not intrinsically bugs.",
+    "rerun_required_by_this_fact_alone": false
+  },
+  "quality_outputs": "FID23.534/18.469 refers to repaired base5/final models, not the unrepaired historical models.",
+  "sources": {
+    "/home/mjy/CMPC-main/experiments/cmpc/diffusion/pretrained/condition_fixed_20261120/audio_preprocessing_verification.json": "b000cc9836e5acbc3449f2e0bca444dd1300dd648021fecf5fd21b363a04675f",
+    "/home/mjy/CMPC-main/experiments/cmpc/diffusion/pretrained/condition_fixed_20261120/verification.json": "fcd0893b6ee55b5c59c45a356caff05af3a986d7774869b9433f34b4acb09035",
+    "/home/mjy/CMPC-main/experiments/cmpc/diffusion/pretrained/condition_fixed_20261120/bank_row_order_verification.json": "05459ef611196868ed2543c35226d8a0fffc01997015a61696a68cc7f26ad91b",
+    "/home/mjy/CMPC-main/experiments/cmpc/log_diffusion_train_log/log_1120_diffusion_fixed_condition_continue5.log": "71b22efdaeb6441d2cbb8700162e78c2f2754e437c2e35c1b3016552e130ce26",
+    "/home/mjy/CMPC-main/experiments/cmpc/log_diffusion_train_log/log_1130_diffusion_fixed_condition_arcface_ddp2.log": "55b98d961029c6e16b01a9e0dd820c25e2320809b2f92b8c5c20c5ddcafd6e5d"
+  }
+}

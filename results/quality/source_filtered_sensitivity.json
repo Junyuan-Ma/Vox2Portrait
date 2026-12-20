@@ -1,0 +1,22 @@
+{
+  "rule": "Exclude all test rows sharing a YouTube source ID with local dev, independent of scores",
+  "excluded_samples": 109,
+  "retained_samples": 10304,
+  "metrics": {
+    "diffusion_base5": {
+      "samples": 10304,
+      "identities": 118,
+      "fid": 23.62021689528143,
+      "kid_mean": 0.0230786572222222,
+      "kid_subset_std": 0.0008174096522518356
+    },
+    "current_arcface_52337": {
+      "samples": 10304,
+      "identities": 118,
+      "fid": 18.547665572089755,
+      "kid_mean": 0.017570255653153143,
+      "kid_subset_std": 0.000601275272038675
+    }
+  },
+  "limitation": "Source-disjoint relative to local paired dev only. Pretrained model exposure remains unknown. Selection defined after audit; supplementary sensitivity, not a new blind test."
+}

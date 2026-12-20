@@ -1,0 +1,47 @@
+{
+  "scope": "Executed settings from the paper/runtime records, not edited YAML defaults",
+  "paper_stage_labels": {
+    "base": "Vox2Portrait (base)",
+    "final": "Vox2Portrait (fine-tuned)"
+  },
+  "archived_experiment_keys": {
+    "base": "diffusion_base5",
+    "final": "current_arcface_52337"
+  },
+  "base": {
+    "epochs": 5,
+    "updates": 130840,
+    "global_batch": 16,
+    "learning_rate": 5e-05,
+    "lpips_weight": 0.01,
+    "identity_weight": 0,
+    "initialization": "fresh U-Net/projector"
+  },
+  "final": {
+    "additional_epochs": 1,
+    "updates": 52337,
+    "global_batch": 8,
+    "learning_rate": 1e-05,
+    "lpips_weight": 0.01,
+    "identity_weight": 0.01,
+    "identity_min_snr": 0.1,
+    "effective_identity_warmup_updates": 2500,
+    "optimizer": "fresh AdamW; base model parameters"
+  },
+  "sampling": {
+    "ddim_steps": 100,
+    "eta": 0,
+    "latent_shape": [
+      3,
+      64,
+      64
+    ],
+    "scale": 0.058
+  },
+  "historical_overrides": [
+    "Base YAML initially specifies three epochs; completed continuation reaches five.",
+    "Per-device batch differs from executed global batch.",
+    "Final nominal warmup5000 becomes2500 effective updates.",
+    "Complete historical launch commands and per-query bulk seeds are not retained."
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "protocol_sha256": "dc77bcd8e2c8810abc28deba4a568e4aa2594addb148ef0c0b91ebfe18fdb70d",
+  "metrics": {
+    "diffusion_base5": {
+      "samples": 10413,
+      "identities": 118,
+      "fid": 23.534353137125436,
+      "kid_mean": 0.022864095032532495,
+      "kid_subset_std": 0.001005219212306363,
+      "kid_x1000_mean": 22.864095032532497,
+      "kid_x1000_subset_std": 1.005219212306363,
+      "identity_balanced": {
+        "samples": 944,
+        "clips_per_identity": 8,
+        "kid_mean": 0.022692017810621256,
+        "kid_subset_std": 0.0009038204259440978
+      }
+    },
+    "current_arcface_52337": {
+      "samples": 10413,
+      "identities": 118,
+      "fid": 18.469160443364473,
+      "kid_mean": 0.017481109867367374,
+      "kid_subset_std": 0.0006996292993402068,
+      "kid_x1000_mean": 17.481109867367373,
+      "kid_x1000_subset_std": 0.6996292993402068,
+      "identity_balanced": {
+        "samples": 944,
+        "clips_per_identity": 8,
+        "kid_mean": 0.018076620180360697,
+        "kid_subset_std": 0.0007385361975176167
+      }
+    },
+    "cmu_voice2face": {
+      "samples": 10413,
+      "identities": 118,
+      "fid": 84.12876029159239,
+      "kid_mean": 0.10121368411411412,
+      "kid_subset_std": 0.0014108618057263342,
+      "kid_x1000_mean": 101.21368411411412,
+      "kid_x1000_subset_std": 1.4108618057263342,
+      "identity_balanced": {
+        "samples": 944,
+        "clips_per_identity": 8,
+        "kid_mean": 0.09948717217434865,
+        "kid_subset_std": 0.0016208211700446844
+      }
+    },
+    "face_from_voice_ast": {
+      "samples": 10413,
+      "identities": 118,
+      "fid": 112.66449294649306,
+      "kid_mean": 0.1260949172872873,
+      "kid_subset_std": 0.0017021418233268617,
+      "kid_x1000_mean": 126.0949172872873,
+      "kid_x1000_subset_std": 1.7021418233268617,
+      "identity_balanced": {
+        "samples": 944,
+        "clips_per_identity": 8,
+        "kid_mean": 0.12415319588677357,
+        "kid_subset_std": 0.0015408395296865793
+      }
+    },
+    "voice2visage_random_mask": {
+      "samples": 10413,
+      "identities": 118,
+      "fid": 55.175230322092546,
+      "kid_mean": 0.061315500215215236,
+      "kid_subset_std": 0.0016110849823907803,
+      "kid_x1000_mean": 61.31550021521524,
+      "kid_x1000_subset_std": 1.6110849823907802,
+      "identity_balanced": {
+        "samples": 944,
+        "clips_per_identity": 8,
+        "kid_mean": 0.06040705720941883,
+        "kid_subset_std": 0.001920573975907788
+      }
+    }
+  },
+  "inventory_statistics": {
+    "real_gt": {
+      "images": 10413,
+      "native_sizes": {
+        "224x224": 10413
+      },
+      "unique_original_file_hashes": 10413,
+      "unique_scored_rgb256_hashes": 10413,
+      "unreadable_images": 0,
+      "feature_sha256": "c36b7ef04f881c9ce3e100aa5afe709ea835f81b92515b2fa33ddeaa4ca44db6"
+    },
+    "diffusion_base5": {
+      "images": 10413,
+      "native_sizes": {
+        "256x256": 10413
+      },
+      "unique_original_file_hashes": 10413,
+      "unique_scored_rgb256_hashes": 10413,
+      "unreadable_images": 0,
+      "feature_sha256": "db68451674f1e1035f9a6868eb3f7e65ba8ee6cc44da30b1a3e15db505a04872"
+    },
+    "current_arcface_52337": {
+      "images": 10413,
+      "native_sizes": {
+        "256x256": 10413
+      },
+      "unique_original_file_hashes": 10413,
+      "unique_scored_rgb256_hashes": 10413,
+      "unreadable_images": 0,
+      "feature_sha256": "8231c739ffc6f2ef5ef03f613927d4584918451d0c47ddaa8a074c602ae24dcc"
+    },
+    "cmu_voice2face": {
+      "images": 10413,
+      "native_sizes": {
+        "64x64": 10413
+      },
+      "unique_original_file_hashes": 10413,
+      "unique_scored_rgb256_hashes": 10413,
+      "unreadable_images": 0,
+      "feature_sha256": "57da06fcfaa807bb2918f3c8a138aa005055058981a148e8ea37b8627cba6f07"
+    },
+    "face_from_voice_ast": {
+      "images": 10413,
+      "native_sizes": {
+        "224x224": 10413
+      },
+      "unique_original_file_hashes": 10413,
+      "unique_scored_rgb256_hashes": 10413,
+      "unreadable_images": 0,
+      "feature_sha256": "6684830b3f3d881df810deeb515a554935fcecd42f28c4f1415a39685b5b4e96"
+    },
+    "voice2visage_random_mask": {
+      "images": 10413,
+      "native_sizes": {
+        "256x256": 10413
+      },
+      "unique_original_file_hashes": 10413,
+      "unique_scored_rgb256_hashes": 10413,
+      "unreadable_images": 0,
+      "feature_sha256": "9f7b4faa46a0fb6f89f3a121258f235882d5eb76dfecc036d442d0dda85fa90b"
+    }
+  },
+  "wall_seconds": 76.64100773818791,
+  "interpretation": "All rows compare archived images to local test GT; KID subset std is not a population CI; public-checkpoint training coverage and audible-input contracts differ.",
+  "fid_implementation": "torch-fidelity 0.3.0, TF-compatible Inception 2048; do not label as Clean-FID",
+  "kid_scale": "raw values and x1000 both reported",
+  "no_portrait_generator_loaded": true,
+  "no_training": true
+}

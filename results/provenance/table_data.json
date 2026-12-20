@@ -1,0 +1,296 @@
+{
+  "metric_sources": [
+    "/home/mjy/new_method/aris_assignment/experiments/cmpc_unet_quality_20261218/metrics.json",
+    "/home/mjy/work_log/baseline_evaluation_20261207/current_comparison_20261207/comparison_summary.json",
+    "/home/mjy/new_method/aris_assignment/experiments/cmpc_unet_quality_20261218/source_filtered_sensitivity.json"
+  ],
+  "tables": {
+    "table1_quality": {
+      "rows": [
+        [
+          "Vox2Portrait (base)",
+          "256 $\\times$ 256",
+          "23.53",
+          "22.86 $\\pm$ 1.01",
+          "0.4586",
+          "0.7892"
+        ],
+        [
+          "Vox2Portrait (fine-tuned)",
+          "256 $\\times$ 256",
+          "18.47",
+          "17.48 $\\pm$ 0.70",
+          "0.4652",
+          "0.7813"
+        ],
+        [
+          "CMU reference",
+          "64 $\\times$ 64",
+          "84.13",
+          "101.21 $\\pm$ 1.41",
+          "0.6108",
+          "0.6922"
+        ],
+        [
+          "AST reference",
+          "224 $\\times$ 224",
+          "112.66",
+          "126.09 $\\pm$ 1.70",
+          "0.6085",
+          "0.6778"
+        ],
+        [
+          "V2V native arm$^{*}$",
+          "256 $\\times$ 256",
+          "55.18",
+          "61.32 $\\pm$ 1.61",
+          "--",
+          "--"
+        ]
+      ],
+      "caption": "Image-distribution and paired-image measurements on the fixed, repeatedly consulted report set (10,413 pairs; 118 identities). Vox2Portrait (base) is the five-epoch checkpoint; Vox2Portrait (fine-tuned) continues it for one additional epoch. Common image scoring is applied to archived outputs. Below the separator, public checkpoints are transfer references with different training, audio and sampling protocols, rather than an equal-data model ranking.",
+      "notes": "FID/KID use all images, RGB 256 Lanczos and the torch-fidelity 0.3.0 TF-compatible Inception extractor. KID: 100 subsets of 1,000; $\\pm$ is subset Monte Carlo SD, not a population confidence interval. LPIPS/CLIP are identity-macro paired metrics; both worsen after fine-tuning. $^{*}$V2V uses random training-donor masks and its native sampling/audio arm; matching paired metrics are unmeasured."
+    },
+    "table2_identity": {
+      "rows": [
+        [
+          "\\shortstack[l]{Vox2Portrait\\\\(base)}",
+          "1.732",
+          "1.814"
+        ],
+        [
+          "\\shortstack[l]{Vox2Portrait\\\\(fine-tuned)}",
+          "1.741",
+          "1.910"
+        ],
+        [
+          "CMU reference",
+          "7.515",
+          "7.281"
+        ],
+        [
+          "AST reference",
+          "15.549",
+          "14.569"
+        ]
+      ],
+      "caption": "Speaker correspondence on 10,413 all-four common-valid report pairs (118 identities), using identity-macro means. R50 and WebFace42M both operate on aligned faces. Stage definitions and transfer-reference scope follow Table~\\ref{tab:quality}.",
+      "notes": "Real-face identity prototypes exclude the query source-video from every identity gallery. Fine-tuned minus base paired identity-bootstrap differences: R50: $+0.00955$ pp, 95\\% CI $[-0.33274,+0.35364]$; WebFace42M: $+0.09644$ pp, 95\\% CI $[-0.17076,+0.36025]$. Both intervals include zero; improvement is not established. Bootstrap: 4,000 identity resamples, seed 20261207, conditional on archived outputs/gallery. CMU/AST have higher retrieval scores within the transfer-reference scope."
+    },
+    "tableS1_sensitivity": {
+      "rows": [
+        [
+          "Full report",
+          "Base",
+          "10,413",
+          "1000",
+          "23.534",
+          "22.864 $\\pm$ 1.005"
+        ],
+        [
+          "Full report",
+          "Fine-tuned",
+          "10,413",
+          "1000",
+          "18.469",
+          "17.481 $\\pm$ 0.700"
+        ],
+        [
+          "Source-filtered",
+          "Base",
+          "10,304",
+          "1000",
+          "23.620",
+          "23.079 $\\pm$ 0.817"
+        ],
+        [
+          "Source-filtered",
+          "Fine-tuned",
+          "10,304",
+          "1000",
+          "18.548",
+          "17.570 $\\pm$ 0.601"
+        ],
+        [
+          "Speaker-balanced",
+          "Base",
+          "944",
+          "500",
+          "--",
+          "22.692 $\\pm$ 0.904"
+        ],
+        [
+          "Speaker-balanced",
+          "Fine-tuned",
+          "944",
+          "500",
+          "--",
+          "18.077 $\\pm$ 0.739"
+        ]
+      ],
+      "caption": "Retrospective local-stage sensitivity measurements. The filtered cohort removes 109 pairs sharing source-video IDs with local paired training, leaving 10,304 pairs and all 118 identities. The balanced sample fixes eight images per identity (944 total).",
+      "notes": "KID uses 100 subsets; subset sizes differ as shown. $\\pm$ denotes subset SD. Balanced FID was not measured. These checks preserve the observed local direction in the specified cohorts; they are not independent blind tests or general robustness guarantees."
+    },
+    "tableS2_attributes_full": {
+      "rows": [
+        [
+          "Base",
+          "95.42",
+          "93.04",
+          "8.950"
+        ],
+        [
+          "Fine-tuned",
+          "93.71",
+          "91.44",
+          "9.278"
+        ],
+        [
+          "CMU reference",
+          "93.77",
+          "91.64",
+          "10.875"
+        ],
+        [
+          "AST reference",
+          "96.53",
+          "94.04",
+          "7.421"
+        ]
+      ],
+      "caption": "Full-report frozen InsightFace attribute proxies, identity-macro aggregation over 118 identities. Metadata agreement uses 10,413 rows; GT-estimate agreement and age differences use 10,408 common-valid pairs.",
+      "notes": "Gender columns report agreement of the generated-image estimated gender with metadata labels or with the GT-image gender estimate. The age column is the mean absolute difference between generated- and GT-image age estimates (years), not true-age error. After fine-tuning, gender agreement declines and absolute age-estimate differences increase relative to base."
+    },
+    "tableS3_attributes_facepp": {
+      "rows": [
+        [
+          "Base",
+          "95.07",
+          "94.87",
+          "9.277"
+        ],
+        [
+          "Fine-tuned",
+          "95.88",
+          "95.67",
+          "9.930"
+        ]
+      ],
+      "caption": "Separate Face++ cohort: 994 common pairs from 100 identities, using pair means. These local-stage results must not be pooled with Table~\\ref{tab:attributes_full}.",
+      "notes": "Gender columns compare the generated-image estimated gender with metadata labels or the GT-image gender estimate. The age column is the mean absolute difference between generated- and GT-image age estimates (years), not true-age error. Cached API results are reused. The historical Voice2Visage Face++ group has a different output/mask protocol from the current random-mask quality arm and is therefore omitted from the current comparison."
+    },
+    "tableS4_training": {
+      "rows": [
+        [
+          "Base",
+          "5",
+          "130,840",
+          "16",
+          "5e-05",
+          "0.01",
+          "0.0",
+          "0"
+        ],
+        [
+          "Fine-tuned",
+          "1",
+          "52,337",
+          "8",
+          "1e-05",
+          "0.01",
+          "0.01",
+          "2500"
+        ]
+      ],
+      "caption": "Executed local generator training recipe, from runtime logs and stage configurations. Fine-tuning starts from the five-epoch base checkpoint with a fresh optimizer; schedules and batch sizes change, preventing an isolated identity-loss causal interpretation.",
+      "notes": "CMPC, the bank and VAE are frozen. Prototype/instance softmax temperature 0.2; training-only instance-condition dropout 0.35. The identity term is cosine distance in a frozen face-embedding space, not the ArcFace classification objective. Sampling is 100-step DDIM with eta 0, three-channel 64x64 latent and scale 0.058."
+    },
+    "tableS5_retrieval_full": {
+      "rows": [
+        [
+          "Base",
+          "Aligned R50",
+          "0.02250",
+          "1.732",
+          "7.496",
+          "0.00417"
+        ],
+        [
+          "Base",
+          "Aligned WebFace42M",
+          "0.01926",
+          "1.814",
+          "7.454",
+          "0.00397"
+        ],
+        [
+          "Fine-tuned",
+          "Aligned R50",
+          "0.02255",
+          "1.741",
+          "7.595",
+          "0.00478"
+        ],
+        [
+          "Fine-tuned",
+          "Aligned WebFace42M",
+          "0.01970",
+          "1.910",
+          "7.492",
+          "0.00440"
+        ],
+        [
+          "CMU reference",
+          "Aligned R50",
+          "0.03130",
+          "7.515",
+          "15.602",
+          "0.02246"
+        ],
+        [
+          "CMU reference",
+          "Aligned WebFace42M",
+          "0.02914",
+          "7.281",
+          "15.038",
+          "0.02152"
+        ],
+        [
+          "AST reference",
+          "Aligned R50",
+          "0.05931",
+          "15.549",
+          "25.734",
+          "0.05116"
+        ],
+        [
+          "AST reference",
+          "Aligned WebFace42M",
+          "0.05432",
+          "14.569",
+          "24.120",
+          "0.04829"
+        ]
+      ],
+      "caption": "Full correspondence metrics, identity-macro means on the four-method common-valid report set (118 identities). Paired-GT cosine has 10,408 valid pairs; retrieval and same-gender margins have 10,413.",
+      "notes": "Paired cosine compares each generated-image embedding with its paired GT-image embedding. Retrieval and margins use source-video-excluded real-face identity prototypes. The same-gender margin is correct-identity cosine minus the mean cosine of wrong identities with the same metadata gender. Cosines and margins are not accuracy. Public-reference native protocols differ. The main identity table retains both local R@1 difference intervals; detailed bootstrap results remain in the source JSON."
+    }
+  },
+  "additional_sources": [
+    "/home/mjy/work_log/baseline_evaluation_20261207/facepp_comparison_20261207/completed_statistics_20261207/complete_models_common_comparison.csv",
+    "/home/mjy/CMPC-main/experiments/cmpc/diffusion/config_diffusion_fixed_condition_20261120.yaml",
+    "/home/mjy/CMPC-main/experiments/cmpc/diffusion/config_diffusion_fixed_condition_arcface_20261120.yaml",
+    "/home/mjy/CMPC-main/experiments/cmpc/log_diffusion_train_log/log_1120_diffusion_fixed_condition_continue5.log",
+    "/home/mjy/CMPC-main/experiments/cmpc/log_diffusion_train_log/log_1130_diffusion_fixed_condition_arcface_ddp2.log"
+  ],
+  "source_sha256": {
+    "/home/mjy/new_method/aris_assignment/experiments/cmpc_unet_quality_20261218/metrics.json": "2cb137b57f6b5af22571842f92d23798c6ede21912efde05602dee741b0bcf00",
+    "/home/mjy/work_log/baseline_evaluation_20261207/current_comparison_20261207/comparison_summary.json": "40566537d2fd7511370c56981c4548c9b671e0fe513e92e5770d32d2803465c1",
+    "/home/mjy/new_method/aris_assignment/experiments/cmpc_unet_quality_20261218/source_filtered_sensitivity.json": "95688fc866a1e4a86a88b9079606c0cf56a6a099d9ebec464aa96fa6e04a5240",
+    "/home/mjy/work_log/baseline_evaluation_20261207/facepp_comparison_20261207/completed_statistics_20261207/complete_models_common_comparison.csv": "0d8ffb5a4da3f3d41dbcdd01664ee02cf36bc126a5453aa5bbc8c38b3a1170f5",
+    "/home/mjy/CMPC-main/experiments/cmpc/diffusion/config_diffusion_fixed_condition_20261120.yaml": "b710419e3d6a58d18a110cd0d88835b67911646f12463ad954a7ec7140a0b9d3",
+    "/home/mjy/CMPC-main/experiments/cmpc/diffusion/config_diffusion_fixed_condition_arcface_20261120.yaml": "9c1dc519248662e544698f07837b33d0f527ce8f08dfaf97d474c1427b89ea87",
+    "/home/mjy/CMPC-main/experiments/cmpc/log_diffusion_train_log/log_1120_diffusion_fixed_condition_continue5.log": "71b22efdaeb6441d2cbb8700162e78c2f2754e437c2e35c1b3016552e130ce26",
+    "/home/mjy/CMPC-main/experiments/cmpc/log_diffusion_train_log/log_1130_diffusion_fixed_condition_arcface_ddp2.log": "55b98d961029c6e16b01a9e0dd820c25e2320809b2f92b8c5c20c5ddcafd6e5d"
+  }
+}

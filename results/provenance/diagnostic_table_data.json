@@ -1,0 +1,168 @@
+{
+  "source": "/home/mjy/new_method/aris_assignment/paper/preparation/input_snapshots/controlled_comparison_metrics.json",
+  "sha256": "70a81c0c39bc6db2484e6af0749b6c16955a0faf6598a816cf25ed031591b32c",
+  "tables": {
+    "tableS6_controlled_noise": {
+      "rows": [
+        [
+          "Same noise, same identity, different speech",
+          "R50",
+          16,
+          "0.6018",
+          "0.5168"
+        ],
+        [
+          "Same noise, different identity, same gender",
+          "R50",
+          96,
+          "0.6151",
+          "0.5332"
+        ],
+        [
+          "Different noise, same speech",
+          "R50",
+          16,
+          "0.0379",
+          "0.0768"
+        ],
+        [
+          "Different noise, different identity",
+          "R50",
+          224,
+          "0.0184",
+          "0.0493"
+        ],
+        [
+          "Same noise, same identity, different speech",
+          "WebFace42M",
+          16,
+          "0.6039",
+          "0.5022"
+        ],
+        [
+          "Same noise, different identity, same gender",
+          "WebFace42M",
+          96,
+          "0.6147",
+          "0.5151"
+        ],
+        [
+          "Different noise, same speech",
+          "WebFace42M",
+          16,
+          "0.0492",
+          "0.0632"
+        ],
+        [
+          "Different noise, different identity",
+          "WebFace42M",
+          224,
+          "0.0064",
+          "0.0355"
+        ]
+      ],
+      "caption": "Generated-image similarity in the existing eight-person controlled experiment: two cross-video speech clips per person and two noise seeds, yielding 32 outputs per local checkpoint. Every speech substitution reconstructs the complete condition.",
+      "notes": "These are generated-to-generated face-feature cosines, not target-identity accuracy. Pair counts share identities and images and are not independent sample sizes. The selected eight-person cohort is not a random full-report population audit."
+    },
+    "tableS7_selected_diagnostics": {
+      "rows": [
+        [
+          "8-person controlled",
+          "R50",
+          32,
+          "0.0205",
+          "0.0166",
+          "15.625",
+          "9.375"
+        ],
+        [
+          "8-person controlled",
+          "WebFace42M",
+          32,
+          "0.0183",
+          "0.0193",
+          "15.625",
+          "15.625"
+        ],
+        [
+          "118-person selected",
+          "R50",
+          236,
+          "0.0351",
+          "0.0324",
+          "1.695",
+          "0.847"
+        ],
+        [
+          "118-person selected",
+          "WebFace42M",
+          236,
+          "0.0296",
+          "0.0288",
+          "1.271",
+          "0.847"
+        ]
+      ],
+      "caption": "Existing selected-cohort correspondence diagnostics. The eight-person cohort uses two speech clips and two seeds; the 118-person cohort uses two clips per identity and one fixed seed (236 queries).",
+      "notes": "Historical gallery, noise and selection protocols differ from the full 10,413-pair table. These rows are supplementary and do not replace the main identity-macro/common-valid results. The archival name heldout118 does not imply a new blind report set."
+    },
+    "tableS8_real_face_control": {
+      "rows": [
+        [
+          "8-person controlled",
+          "R50",
+          "100.000",
+          "100.000"
+        ],
+        [
+          "8-person controlled",
+          "WebFace42M",
+          "100.000",
+          "100.000"
+        ],
+        [
+          "118-person selected",
+          "R50",
+          "99.576",
+          "100.000"
+        ],
+        [
+          "118-person selected",
+          "WebFace42M",
+          "99.153",
+          "100.000"
+        ]
+      ],
+      "caption": "Cached real-face positive controls under the corresponding selected diagnostic protocols.",
+      "notes": "The queries are real reference faces rather than generated outputs. The gallery excludes the query source video for the correct identity under the archived diagnostic protocol. These controls verify discrimination within these selected cohorts, not population calibration or generator performance."
+    }
+  },
+  "selected_lpips": {
+    "controlled8": {
+      "n_queries": 32,
+      "n_identities": 8,
+      "before": 0.47968550119549036,
+      "after": 0.4629068160429597,
+      "delta_query_mean": -0.01677868515253067,
+      "delta_id_macro_mean": -0.01677868515253067,
+      "delta_id_bootstrap_95ci": [
+        -0.026638862583786248,
+        -0.006635840982198715
+      ],
+      "interval_scope": "Paired identity clusters, fixed selected clips/noises/gallery; not full-population uncertainty"
+    },
+    "heldout118": {
+      "n_queries": 236,
+      "n_identities": 118,
+      "before": 0.516805304056507,
+      "after": 0.47809069868871723,
+      "delta_query_mean": -0.03871460536778983,
+      "delta_id_macro_mean": -0.03871460536778983,
+      "delta_id_bootstrap_95ci": [
+        -0.042232027176325605,
+        -0.03507265769639763
+      ],
+      "interval_scope": "Paired identity clusters, fixed selected clips/noises/gallery; not full-population uncertainty"
+    }
+  }
+}

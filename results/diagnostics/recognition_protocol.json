@@ -1,0 +1,17 @@
+{
+  "models": {
+    "/home/mjy/.insightface/models/buffalo_l/w600k_r50.onnx": "4c06341c33c2ca1f86781dab0e829f88ad5b64be9fba56e56bc9ebdefc619e43",
+    "/home/mjy/Arc2Face/models/antelopev2/arcface.onnx": "ec639a0429b4819130d1405a2d3b38beaa4cc4a6c5bd9cf48b94fdf65461de83",
+    "/home/mjy/.insightface/models/buffalo_l/det_10g.onnx": "5838f7fe053675b1c7a08b633df49e7af5495cee0493c7dcf6697200b85b5b91"
+  },
+  "det_size": 256,
+  "det_threshold": 0.5,
+  "nms": 0.4,
+  "face_selection": "Largest face area, then confidence; never GT matching",
+  "fixed_r50": "Existing fixed RGB256 -> bilinear112 [-1,1], no detection",
+  "aligned": "Independent five-point norm_crop2 112, same aligned crop for both recognizers; official get_feat conversion",
+  "provider": "CPUExecutionProvider",
+  "dtype": "FP32",
+  "failures": "NaN/omitted score retained; no fixed fallback",
+  "independent_model": "WebFace42M differs from R50 training teacher; pretraining ID overlap not audited"
+}

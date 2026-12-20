@@ -1,0 +1,873 @@
+{
+  "date_utc": "2026-12-07",
+  "expected_samples": 10413,
+  "identities": 118,
+  "comparison_scope": "Same test pairs and image scoring; archived diffusion audible PCM equivalence to new baselines NOT verified. Not strict shared-input model ranking.",
+  "aggregation": "identity macro on all-four common-valid per metric; pair micro also reported",
+  "methods": {
+    "diffusion_base5": {
+      "aligned_r50": {
+        "paired_gt_cosine": {
+          "own_valid": {
+            "valid": 10408,
+            "pair_mean": 0.022745705775418703,
+            "identity_macro": 0.02249723525514481,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10408,
+            "pair_mean": 0.022745705775418703,
+            "identity_macro": 0.02249723525514481,
+            "identities": 118
+          }
+        },
+        "crossvideo_id_r1": {
+          "own_valid": {
+            "valid": 10413,
+            "pair_mean": 0.01699798329011812,
+            "identity_macro": 0.0173171852962846,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10413,
+            "pair_mean": 0.01699798329011812,
+            "identity_macro": 0.0173171852962846,
+            "identities": 118
+          }
+        },
+        "crossvideo_id_r5": {
+          "own_valid": {
+            "valid": 10413,
+            "pair_mean": 0.07509843464899645,
+            "identity_macro": 0.07495876121780432,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10413,
+            "pair_mean": 0.07509843464899645,
+            "identity_macro": 0.07495876121780432,
+            "identities": 118
+          }
+        },
+        "samegender_correct_minus_wrong_margin": {
+          "own_valid": {
+            "valid": 10413,
+            "pair_mean": 0.003866471430419313,
+            "identity_macro": 0.004171877662825621,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10413,
+            "pair_mean": 0.003866471430419313,
+            "identity_macro": 0.004171877662825621,
+            "identities": 118
+          }
+        }
+      },
+      "aligned_webface42m": {
+        "paired_gt_cosine": {
+          "own_valid": {
+            "valid": 10408,
+            "pair_mean": 0.019528302486394807,
+            "identity_macro": 0.0192614308005032,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10408,
+            "pair_mean": 0.019528302486394807,
+            "identity_macro": 0.0192614308005032,
+            "identities": 118
+          }
+        },
+        "crossvideo_id_r1": {
+          "own_valid": {
+            "valid": 10413,
+            "pair_mean": 0.0177662537213099,
+            "identity_macro": 0.01813605294262361,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10413,
+            "pair_mean": 0.0177662537213099,
+            "identity_macro": 0.01813605294262361,
+            "identities": 118
+          }
+        },
+        "crossvideo_id_r5": {
+          "own_valid": {
+            "valid": 10413,
+            "pair_mean": 0.07442619802170364,
+            "identity_macro": 0.07454125152640897,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10413,
+            "pair_mean": 0.07442619802170364,
+            "identity_macro": 0.07454125152640897,
+            "identities": 118
+          }
+        },
+        "samegender_correct_minus_wrong_margin": {
+          "own_valid": {
+            "valid": 10413,
+            "pair_mean": 0.003678257389395542,
+            "identity_macro": 0.00397436370677128,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10413,
+            "pair_mean": 0.003678257389395542,
+            "identity_macro": 0.00397436370677128,
+            "identities": 118
+          }
+        }
+      },
+      "lpips": {
+        "valid": 10413,
+        "pair_mean": 0.45780676977957036,
+        "identity_macro": 0.4585556576984637,
+        "identities": 118
+      },
+      "clip_cosine": {
+        "valid": 10413,
+        "pair_mean": 0.7889775572278297,
+        "identity_macro": 0.7891750065212936,
+        "identities": 118
+      },
+      "attributes": {
+        "sex_metadata_accuracy": {
+          "own_valid": {
+            "valid": 10413,
+            "pair_mean": 0.9564006530298665,
+            "identity_macro": 0.9542183145877418,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10413,
+            "pair_mean": 0.9564006530298665,
+            "identity_macro": 0.9542183145877418,
+            "identities": 118
+          }
+        },
+        "sex_gt_estimate_consistency": {
+          "own_valid": {
+            "valid": 10408,
+            "pair_mean": 0.9328401229823213,
+            "identity_macro": 0.9304276218494028,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10408,
+            "pair_mean": 0.9328401229823213,
+            "identity_macro": 0.9304276218494028,
+            "identities": 118
+          }
+        },
+        "age_estimate_absolute_difference": {
+          "own_valid": {
+            "valid": 10408,
+            "pair_mean": 8.790833973866256,
+            "identity_macro": 8.95014237398725,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10408,
+            "pair_mean": 8.790833973866256,
+            "identity_macro": 8.95014237398725,
+            "identities": 118
+          }
+        },
+        "age_estimate_within10": {
+          "own_valid": {
+            "valid": 10408,
+            "pair_mean": 0.6753458877786318,
+            "identity_macro": 0.6680565364804543,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10408,
+            "pair_mean": 0.6753458877786318,
+            "identity_macro": 0.6680565364804543,
+            "identities": 118
+          }
+        },
+        "metadata_sex_recall": {
+          "f": 0.9499136442141624,
+          "m": 0.959648364317625
+        },
+        "metadata_sex_balanced_accuracy": 0.9547810042658937
+      }
+    },
+    "current_arcface_52337": {
+      "aligned_r50": {
+        "paired_gt_cosine": {
+          "own_valid": {
+            "valid": 10408,
+            "pair_mean": 0.02276928393376671,
+            "identity_macro": 0.022553944530428447,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10408,
+            "pair_mean": 0.02276928393376671,
+            "identity_macro": 0.022553944530428447,
+            "identities": 118
+          }
+        },
+        "crossvideo_id_r1": {
+          "own_valid": {
+            "valid": 10413,
+            "pair_mean": 0.017190050897916066,
+            "identity_macro": 0.017412724699256588,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10413,
+            "pair_mean": 0.017190050897916066,
+            "identity_macro": 0.017412724699256588,
+            "identities": 118
+          }
+        },
+        "crossvideo_id_r5": {
+          "own_valid": {
+            "valid": 10413,
+            "pair_mean": 0.0749063670411985,
+            "identity_macro": 0.07594674564331384,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10413,
+            "pair_mean": 0.0749063670411985,
+            "identity_macro": 0.07594674564331384,
+            "identities": 118
+          }
+        },
+        "samegender_correct_minus_wrong_margin": {
+          "own_valid": {
+            "valid": 10413,
+            "pair_mean": 0.004110322099515631,
+            "identity_macro": 0.004780214622876278,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10413,
+            "pair_mean": 0.004110322099515631,
+            "identity_macro": 0.004780214622876278,
+            "identities": 118
+          }
+        }
+      },
+      "aligned_webface42m": {
+        "paired_gt_cosine": {
+          "own_valid": {
+            "valid": 10408,
+            "pair_mean": 0.01967310233314652,
+            "identity_macro": 0.019698195257445483,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10408,
+            "pair_mean": 0.01967310233314652,
+            "identity_macro": 0.019698195257445483,
+            "identities": 118
+          }
+        },
+        "crossvideo_id_r1": {
+          "own_valid": {
+            "valid": 10413,
+            "pair_mean": 0.018822625564198597,
+            "identity_macro": 0.019100426917756458,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10413,
+            "pair_mean": 0.018822625564198597,
+            "identity_macro": 0.019100426917756458,
+            "identities": 118
+          }
+        },
+        "crossvideo_id_r5": {
+          "own_valid": {
+            "valid": 10413,
+            "pair_mean": 0.07269758955152214,
+            "identity_macro": 0.07492242537825562,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10413,
+            "pair_mean": 0.07269758955152214,
+            "identity_macro": 0.07492242537825562,
+            "identities": 118
+          }
+        },
+        "samegender_correct_minus_wrong_margin": {
+          "own_valid": {
+            "valid": 10413,
+            "pair_mean": 0.003682666563950454,
+            "identity_macro": 0.004398966645310888,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10413,
+            "pair_mean": 0.003682666563950454,
+            "identity_macro": 0.004398966645310888,
+            "identities": 118
+          }
+        }
+      },
+      "lpips": {
+        "valid": 10413,
+        "pair_mean": 0.4645360756433286,
+        "identity_macro": 0.46515175569675415,
+        "identities": 118
+      },
+      "clip_cosine": {
+        "valid": 10413,
+        "pair_mean": 0.7811199756700344,
+        "identity_macro": 0.7813053733032854,
+        "identities": 118
+      },
+      "attributes": {
+        "sex_metadata_accuracy": {
+          "own_valid": {
+            "valid": 10413,
+            "pair_mean": 0.9398828387592433,
+            "identity_macro": 0.9370750305871838,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10413,
+            "pair_mean": 0.9398828387592433,
+            "identity_macro": 0.9370750305871838,
+            "identities": 118
+          }
+        },
+        "sex_gt_estimate_consistency": {
+          "own_valid": {
+            "valid": 10408,
+            "pair_mean": 0.9173712528823982,
+            "identity_macro": 0.9144244794542169,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10408,
+            "pair_mean": 0.9173712528823982,
+            "identity_macro": 0.9144244794542169,
+            "identities": 118
+          }
+        },
+        "age_estimate_absolute_difference": {
+          "own_valid": {
+            "valid": 10408,
+            "pair_mean": 9.111933128362798,
+            "identity_macro": 9.278381481420341,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10408,
+            "pair_mean": 9.111933128362798,
+            "identity_macro": 9.278381481420341,
+            "identities": 118
+          }
+        },
+        "age_estimate_within10": {
+          "own_valid": {
+            "valid": 10408,
+            "pair_mean": 0.6623750960799385,
+            "identity_macro": 0.6549406255362755,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10408,
+            "pair_mean": 0.6623750960799385,
+            "identity_macro": 0.6549406255362755,
+            "identities": 118
+          }
+        },
+        "metadata_sex_recall": {
+          "f": 0.9510650546919976,
+          "m": 0.9342844790315608
+        },
+        "metadata_sex_balanced_accuracy": 0.9426747668617792
+      }
+    },
+    "cmu_voice2face": {
+      "aligned_r50": {
+        "paired_gt_cosine": {
+          "own_valid": {
+            "valid": 10408,
+            "pair_mean": 0.030825350047967867,
+            "identity_macro": 0.03130243034994474,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10408,
+            "pair_mean": 0.030825350047967867,
+            "identity_macro": 0.03130243034994474,
+            "identities": 118
+          }
+        },
+        "crossvideo_id_r1": {
+          "own_valid": {
+            "valid": 10413,
+            "pair_mean": 0.073177758571017,
+            "identity_macro": 0.07515389934062125,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10413,
+            "pair_mean": 0.073177758571017,
+            "identity_macro": 0.07515389934062125,
+            "identities": 118
+          }
+        },
+        "crossvideo_id_r5": {
+          "own_valid": {
+            "valid": 10413,
+            "pair_mean": 0.15182944396427542,
+            "identity_macro": 0.15601697707513584,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10413,
+            "pair_mean": 0.15182944396427542,
+            "identity_macro": 0.15601697707513584,
+            "identities": 118
+          }
+        },
+        "samegender_correct_minus_wrong_margin": {
+          "own_valid": {
+            "valid": 10413,
+            "pair_mean": 0.021329634995325624,
+            "identity_macro": 0.022464035979959187,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10413,
+            "pair_mean": 0.021329634995325624,
+            "identity_macro": 0.022464035979959187,
+            "identities": 118
+          }
+        }
+      },
+      "aligned_webface42m": {
+        "paired_gt_cosine": {
+          "own_valid": {
+            "valid": 10408,
+            "pair_mean": 0.02832404833038153,
+            "identity_macro": 0.0291352082052928,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10408,
+            "pair_mean": 0.02832404833038153,
+            "identity_macro": 0.0291352082052928,
+            "identities": 118
+          }
+        },
+        "crossvideo_id_r1": {
+          "own_valid": {
+            "valid": 10413,
+            "pair_mean": 0.07125708249303755,
+            "identity_macro": 0.07281438499621767,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10413,
+            "pair_mean": 0.07125708249303755,
+            "identity_macro": 0.07281438499621767,
+            "identities": 118
+          }
+        },
+        "crossvideo_id_r5": {
+          "own_valid": {
+            "valid": 10413,
+            "pair_mean": 0.14453087486795352,
+            "identity_macro": 0.15037576256753973,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10413,
+            "pair_mean": 0.14453087486795352,
+            "identity_macro": 0.15037576256753973,
+            "identities": 118
+          }
+        },
+        "samegender_correct_minus_wrong_margin": {
+          "own_valid": {
+            "valid": 10413,
+            "pair_mean": 0.01976818782771329,
+            "identity_macro": 0.02151625174743197,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10413,
+            "pair_mean": 0.01976818782771329,
+            "identity_macro": 0.02151625174743197,
+            "identities": 118
+          }
+        }
+      },
+      "lpips": {
+        "valid": 10413,
+        "pair_mean": 0.6110428236042127,
+        "identity_macro": 0.6107797104737249,
+        "identities": 118
+      },
+      "clip_cosine": {
+        "valid": 10413,
+        "pair_mean": 0.6916355863664309,
+        "identity_macro": 0.6921755190937543,
+        "identities": 118
+      },
+      "attributes": {
+        "sex_metadata_accuracy": {
+          "own_valid": {
+            "valid": 10413,
+            "pair_mean": 0.9408431767982329,
+            "identity_macro": 0.9377129367596198,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10413,
+            "pair_mean": 0.9408431767982329,
+            "identity_macro": 0.9377129367596198,
+            "identities": 118
+          }
+        },
+        "sex_gt_estimate_consistency": {
+          "own_valid": {
+            "valid": 10408,
+            "pair_mean": 0.9196771714066103,
+            "identity_macro": 0.9163811435944756,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10408,
+            "pair_mean": 0.9196771714066103,
+            "identity_macro": 0.9163811435944756,
+            "identities": 118
+          }
+        },
+        "age_estimate_absolute_difference": {
+          "own_valid": {
+            "valid": 10408,
+            "pair_mean": 10.728093774019985,
+            "identity_macro": 10.87488973817873,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10408,
+            "pair_mean": 10.728093774019985,
+            "identity_macro": 10.87488973817873,
+            "identities": 118
+          }
+        },
+        "age_estimate_within10": {
+          "own_valid": {
+            "valid": 10408,
+            "pair_mean": 0.5874327440430438,
+            "identity_macro": 0.5786507268109076,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10408,
+            "pair_mean": 0.5874327440430438,
+            "identity_macro": 0.5786507268109076,
+            "identities": 118
+          }
+        },
+        "metadata_sex_recall": {
+          "f": 0.959412780656304,
+          "m": 0.9315463323245424
+        },
+        "metadata_sex_balanced_accuracy": 0.9454795564904233
+      }
+    },
+    "face_from_voice_ast": {
+      "aligned_r50": {
+        "paired_gt_cosine": {
+          "own_valid": {
+            "valid": 10408,
+            "pair_mean": 0.05952531431841347,
+            "identity_macro": 0.059312308611004776,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10408,
+            "pair_mean": 0.05952531431841347,
+            "identity_macro": 0.059312308611004776,
+            "identities": 118
+          }
+        },
+        "crossvideo_id_r1": {
+          "own_valid": {
+            "valid": 10413,
+            "pair_mean": 0.15413425525785077,
+            "identity_macro": 0.1554910180569409,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10413,
+            "pair_mean": 0.15413425525785077,
+            "identity_macro": 0.1554910180569409,
+            "identities": 118
+          }
+        },
+        "crossvideo_id_r5": {
+          "own_valid": {
+            "valid": 10413,
+            "pair_mean": 0.25593008739076156,
+            "identity_macro": 0.25734465166137793,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10413,
+            "pair_mean": 0.25593008739076156,
+            "identity_macro": 0.25734465166137793,
+            "identities": 118
+          }
+        },
+        "samegender_correct_minus_wrong_margin": {
+          "own_valid": {
+            "valid": 10413,
+            "pair_mean": 0.05093491666593851,
+            "identity_macro": 0.05116378336063161,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10413,
+            "pair_mean": 0.05093491666593851,
+            "identity_macro": 0.05116378336063161,
+            "identities": 118
+          }
+        }
+      },
+      "aligned_webface42m": {
+        "paired_gt_cosine": {
+          "own_valid": {
+            "valid": 10408,
+            "pair_mean": 0.054384284074384066,
+            "identity_macro": 0.05432203568895403,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10408,
+            "pair_mean": 0.054384284074384066,
+            "identity_macro": 0.05432203568895403,
+            "identities": 118
+          }
+        },
+        "crossvideo_id_r1": {
+          "own_valid": {
+            "valid": 10413,
+            "pair_mean": 0.14357053682896379,
+            "identity_macro": 0.14568574759976746,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10413,
+            "pair_mean": 0.14357053682896379,
+            "identity_macro": 0.14568574759976746,
+            "identities": 118
+          }
+        },
+        "crossvideo_id_r5": {
+          "own_valid": {
+            "valid": 10413,
+            "pair_mean": 0.2379717660616537,
+            "identity_macro": 0.24119747159484886,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10413,
+            "pair_mean": 0.2379717660616537,
+            "identity_macro": 0.24119747159484886,
+            "identities": 118
+          }
+        },
+        "samegender_correct_minus_wrong_margin": {
+          "own_valid": {
+            "valid": 10413,
+            "pair_mean": 0.04794388962407047,
+            "identity_macro": 0.04828768472264946,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10413,
+            "pair_mean": 0.04794388962407047,
+            "identity_macro": 0.04828768472264946,
+            "identities": 118
+          }
+        }
+      },
+      "lpips": {
+        "valid": 10413,
+        "pair_mean": 0.6082265500398187,
+        "identity_macro": 0.6084584100270259,
+        "identities": 118
+      },
+      "clip_cosine": {
+        "valid": 10413,
+        "pair_mean": 0.677469818330253,
+        "identity_macro": 0.6777979145087738,
+        "identities": 118
+      },
+      "attributes": {
+        "sex_metadata_accuracy": {
+          "own_valid": {
+            "valid": 10413,
+            "pair_mean": 0.9635071545183904,
+            "identity_macro": 0.965290044449491,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10413,
+            "pair_mean": 0.9635071545183904,
+            "identity_macro": 0.965290044449491,
+            "identities": 118
+          }
+        },
+        "sex_gt_estimate_consistency": {
+          "own_valid": {
+            "valid": 10408,
+            "pair_mean": 0.9396617986164489,
+            "identity_macro": 0.9403813212357922,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10408,
+            "pair_mean": 0.9396617986164489,
+            "identity_macro": 0.9403813212357922,
+            "identities": 118
+          }
+        },
+        "age_estimate_absolute_difference": {
+          "own_valid": {
+            "valid": 10408,
+            "pair_mean": 7.2673904688701,
+            "identity_macro": 7.42053397926773,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10408,
+            "pair_mean": 7.2673904688701,
+            "identity_macro": 7.42053397926773,
+            "identities": 118
+          }
+        },
+        "age_estimate_within10": {
+          "own_valid": {
+            "valid": 10408,
+            "pair_mean": 0.7658531898539584,
+            "identity_macro": 0.7557493963763393,
+            "identities": 118
+          },
+          "common_valid": {
+            "valid": 10408,
+            "pair_mean": 0.7658531898539584,
+            "identity_macro": 0.7557493963763393,
+            "identities": 118
+          }
+        },
+        "metadata_sex_recall": {
+          "f": 0.9959700633275763,
+          "m": 0.9472546476437527
+        },
+        "metadata_sex_balanced_accuracy": 0.9716123554856645
+      }
+    }
+  },
+  "GT_sex_estimator_accuracy": {
+    "valid": 10408,
+    "pair_mean": 0.9707916986933128,
+    "identity_macro": 0.9699297115693786,
+    "identities": 118
+  },
+  "paired_identity_bootstrap": {
+    "cmu_voice2face_minus_diffusion_base5/aligned_r50/paired_gt_cosine": {
+      "identity_macro_delta": 0.008805195094799921,
+      "ci95": [
+        0.001240895365132315,
+        0.016760246219425158
+      ]
+    },
+    "cmu_voice2face_minus_diffusion_base5/aligned_r50/crossvideo_id_r1": {
+      "identity_macro_delta": 0.05783671404433666,
+      "ci95": [
+        0.03271946303181769,
+        0.08530317268664346
+      ]
+    },
+    "cmu_voice2face_minus_diffusion_base5/aligned_webface42m/paired_gt_cosine": {
+      "identity_macro_delta": 0.009873777404789601,
+      "ci95": [
+        0.0028965652188636267,
+        0.017631010392542442
+      ]
+    },
+    "cmu_voice2face_minus_diffusion_base5/aligned_webface42m/crossvideo_id_r1": {
+      "identity_macro_delta": 0.05467833205359407,
+      "ci95": [
+        0.029202281705873526,
+        0.0820208400401573
+      ]
+    },
+    "face_from_voice_ast_minus_diffusion_base5/aligned_r50/paired_gt_cosine": {
+      "identity_macro_delta": 0.03681507335585999,
+      "ci95": [
+        0.02481607360079771,
+        0.04999515328243431
+      ]
+    },
+    "face_from_voice_ast_minus_diffusion_base5/aligned_r50/crossvideo_id_r1": {
+      "identity_macro_delta": 0.13817383276065628,
+      "ci95": [
+        0.08837185580212019,
+        0.1915238664756073
+      ]
+    },
+    "face_from_voice_ast_minus_diffusion_base5/aligned_webface42m/paired_gt_cosine": {
+      "identity_macro_delta": 0.03506060488845083,
+      "ci95": [
+        0.023082453121853887,
+        0.04827386785311801
+      ]
+    },
+    "face_from_voice_ast_minus_diffusion_base5/aligned_webface42m/crossvideo_id_r1": {
+      "identity_macro_delta": 0.12754969465714383,
+      "ci95": [
+        0.07960924423814277,
+        0.180646214453924
+      ]
+    },
+    "current_arcface_52337_minus_diffusion_base5/aligned_r50/paired_gt_cosine": {
+      "identity_macro_delta": 5.6709275283637515e-05,
+      "ci95": [
+        -0.0015405408280608622,
+        0.0015789652336490767
+      ]
+    },
+    "current_arcface_52337_minus_diffusion_base5/aligned_r50/crossvideo_id_r1": {
+      "identity_macro_delta": 9.553940297198825e-05,
+      "ci95": [
+        -0.0033273816357899198,
+        0.00353637956796302
+      ]
+    },
+    "current_arcface_52337_minus_diffusion_base5/aligned_webface42m/paired_gt_cosine": {
+      "identity_macro_delta": 0.00043676445694228503,
+      "ci95": [
+        -0.0010994295231597775,
+        0.0019124086847656248
+      ]
+    },
+    "current_arcface_52337_minus_diffusion_base5/aligned_webface42m/crossvideo_id_r1": {
+      "identity_macro_delta": 0.0009643739751328403,
+      "ci95": [
+        -0.0017076189189517328,
+        0.0036024756463850526
+      ]
+    }
+  }
+}

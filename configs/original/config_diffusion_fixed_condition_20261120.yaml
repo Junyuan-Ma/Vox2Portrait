@@ -1,0 +1,133 @@
+# Stage A: fresh UNet/projector, corrected audio and verified bank; 3 epochs, then resume to 5.
+device: cuda
+paths:
+  cmpc_experiment_root: /home/mjy/CMPC-main/experiments/cmpc
+  voice2visage_root: /var/tmp/mjy_voice2visage_new_20261109/sources/Voice2Visage/Voice2Visage
+data:
+  manifest_file: /home/mjy/CMPC-main/experiments/cmpc/manifest_repair_20261116/full_repair_v1/manifest.repaired.csv
+  split: dev
+  eval_split: null
+  image_size: 256
+  batch_size: 4
+  num_workers: 4
+  audio_preprocessing: cmpc_zscore_v1
+  audio_num_mels: 128
+  audio_num_frames: 512
+prototype_bank:
+  path: /home/mjy/CMPC-main/experiments/cmpc/diffusion/pretrained/condition_fixed_20261120/face_bank_dev.pth.tar
+  centroid_level: -1
+  top_k: 4
+  temperature: 0.2
+  rerank_top_k: 4
+  rerank_pool_size: 64
+  rerank_temperature: 0.2
+  rerank_audio_weight: 0.7
+  rerank_proto_weight: 0.3
+  require_verified: true
+vae:
+  target: ldm.models.autoencoder.AutoencoderKL
+  params:
+    embed_dim: 3
+    monitor: val/rec_loss
+    ckpt_path: /home/mjy/Voice2Visage-Deciphering-Faces-from-Voices-main/last.ckpt
+    ddconfig:
+      double_z: true
+      z_channels: 3
+      resolution: 256
+      in_channels: 3
+      out_ch: 3
+      ch: 128
+      ch_mult:
+      - 1
+      - 2
+      - 4
+      num_res_blocks: 2
+      attn_resolutions: []
+      dropout: 0.0
+    lossconfig:
+      target: torch.nn.Identity
+cmpc:
+  target: models.fv_transformer.FVTransformerWrapper
+  params:
+    out_dim: 512
+    embed_dim: 768
+    patch_size: 16
+    depth: 12
+    modality_specific_depth: 11
+    num_heads: 12
+    audio_size:
+    - 128
+    - 512
+    face_size:
+    - 224
+    - 224
+    mlp_ratio: 4.0
+    drop_rate: 0.1
+    attn_drop_rate: 0.1
+    drop_path_rate: 0.1
+cmpc_checkpoint: /home/mjy/CMPC-main/checkpoints/CMPC/PreparedVoxCeleb2Transformer_0915_filtdata/mjy/checkpoint.pth.tar
+unet:
+  target: ldm.modules.diffusionmodules.openaimodel.UNetModel
+  params:
+    image_size: 64
+    in_channels: 3
+    model_channels: 192
+    out_channels: 3
+    num_res_blocks: 2
+    attention_resolutions:
+    - 8
+    - 4
+    - 2
+    dropout: 0.0
+    channel_mult:
+    - 1
+    - 2
+    - 3
+    - 5
+    num_heads: 32
+    use_spatial_transformer: true
+    transformer_depth: 1
+    context_dim: 640
+    use_checkpoint: true
+    legacy: false
+model:
+  audio_dim: 512
+  proto_dim: 512
+  face_dim: 512
+  context_dim: 640
+  num_proto_tokens: 4
+  num_face_tokens: 4
+  latent_scale_factor: 0.058
+  cmpc_face_size: 224
+training:
+  timesteps: 1000
+  lr: 5.0e-05
+  epochs: 3
+  max_steps: 0
+  log_every: 50
+  save_every: 1000
+  proto_loss_weight: 0.0
+  ref_loss_weight: 0.0
+  lpips_loss_weight: 0.01
+  lpips_net: alex
+  face_condition_dropout: 0.35
+  eval_every: 0
+  eval_max_batches: 1000
+  seed: 0
+  identity_loss_weight: 0.0
+  identity_warmup_steps: 0
+  init_from: null
+  snapshot_every: 26168
+  require_fresh_output: true
+output_dir: /home/mjy/CMPC-main/experiments/cmpc/diffusion/checkpoints/outputs_1120_diffusion_fixed_condition_lpips0.01
+cmpc_strict_load: true
+bank_build:
+  batch_size: 64
+  num_workers: 4
+  num_cluster:
+  - 1000
+  - 1500
+  - 2000
+  Niter: 20
+  metric: cosine
+  seed: 0

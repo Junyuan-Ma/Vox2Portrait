@@ -1,0 +1,283 @@
+{
+  "prepared_utc": "2026-12-20T05:52:21.277046+00:00",
+  "status": "local_source_handoff_prepared",
+  "source_files_copied_unchanged": 54,
+  "python_files_syntax_checked": 36,
+  "source_records": [
+    {
+      "file": "src/cmpc/diffusion/__init__.py",
+      "original": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/__init__.py",
+      "sha256": "4deb32faa5ad7a01f002a9cd07bcf0929eb3148b6e91a44f3c82de42ee19e626"
+    },
+    {
+      "file": "src/cmpc/diffusion/train_diffusion.py",
+      "original": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/train_diffusion.py",
+      "sha256": "2d2117005257c1605af33ea700fdd2c70ad78b6bdd41a62ef8e13432854763cc"
+    },
+    {
+      "file": "src/cmpc/diffusion/dataset.py",
+      "original": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/dataset.py",
+      "sha256": "b283d879e1515f6a07947ffc6496a2b743b0063873bb6ec97e98cd441ab1cd26"
+    },
+    {
+      "file": "src/cmpc/diffusion/conditioning_protocol.py",
+      "original": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/conditioning_protocol.py",
+      "sha256": "0468b23b224591fcc80b886536d74f554f5bf4a19521a935c647519792f6fd77"
+    },
+    {
+      "file": "src/cmpc/diffusion/identity_loss.py",
+      "original": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/identity_loss.py",
+      "sha256": "cacee0cef474690d3b06d98e603eb296c8d424783e760b429d42d4ba6c95a72e"
+    },
+    {
+      "file": "src/cmpc/diffusion/distributed_training.py",
+      "original": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/distributed_training.py",
+      "sha256": "a38d8d1960b653b6b80ef3be3772334fc65087260b9573e0fe305a3f346370cf"
+    },
+    {
+      "file": "src/cmpc/diffusion/inference_utils.py",
+      "original": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/inference_utils.py",
+      "sha256": "5162d580f1e88bc5915c9d4907d8582e5f3240bf1cef6998e8ddb27047ef0d20"
+    },
+    {
+      "file": "src/cmpc/diffusion/generate_test_faces.py",
+      "original": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/generate_test_faces.py",
+      "sha256": "996e5648c07830aa8b38855582429636c8bc72106e263bf4157c069529430711"
+    },
+    {
+      "file": "src/cmpc/diffusion/prototype_bank.py",
+      "original": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/prototype_bank.py",
+      "sha256": "1b18a7797d43727b0146ff725df1bccf00ee68f74d5a3774851333b54d8aaffb"
+    },
+    {
+      "file": "src/cmpc/diffusion/prototype_bank_tool.py",
+      "original": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/prototype_bank_tool.py",
+      "sha256": "ef5742addac0d194b722cfad942aa50684c5006df94baaa51b506dc16729d793"
+    },
+    {
+      "file": "src/cmpc/diffusion/prepare_manifest.py",
+      "original": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/prepare_manifest.py",
+      "sha256": "d763c29467231a1070cbd3b80b8a3a79b9553c011e38baf56cac2a199be9da51"
+    },
+    {
+      "file": "src/cmpc/diffusion/evaluate_clip_similarity.py",
+      "original": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/evaluate_clip_similarity.py",
+      "sha256": "7c10fd9b450ea3fb4e4e3ffed08f01b6b91de98b20a2fe2df221196d822de303"
+    },
+    {
+      "file": "src/cmpc/diffusion/evaluate_open_clip_similarity.py",
+      "original": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/evaluate_open_clip_similarity.py",
+      "sha256": "02f75ccdf44e2df4bc6034e28100b83a92429073ab62e6fecd449fff7493dce7"
+    },
+    {
+      "file": "src/cmpc/models/__init__.py",
+      "original": "/home/mjy/CMPC-main/experiments/cmpc/models/__init__.py",
+      "sha256": "f3eddf9f9c9111be9aae5ae09cc8097a78b00615fdf070e82996412813872787"
+    },
+    {
+      "file": "src/cmpc/models/fv_resnet.py",
+      "original": "/home/mjy/CMPC-main/experiments/cmpc/models/fv_resnet.py",
+      "sha256": "a8475cda86725d60ab602f39a78d710e948fed4050322c5b30062ba5865e5704"
+    },
+    {
+      "file": "src/cmpc/models/fv_transformer.py",
+      "original": "/home/mjy/CMPC-main/experiments/cmpc/models/fv_transformer.py",
+      "sha256": "a13cc6544c70b475bd9b50d8334c1c2ac152d0b0c7fe9a7c2f1f63dd1ab4370b"
+    },
+    {
+      "file": "src/cmpc/models/fv_wrapper.py",
+      "original": "/home/mjy/CMPC-main/experiments/cmpc/models/fv_wrapper.py",
+      "sha256": "bf2047c1103869dfe25d7880683be15a4184c51517d379f368b665f3a7fd1b24"
+    },
+    {
+      "file": "src/cmpc/keops_kmeans.py",
+      "original": "/home/mjy/CMPC-main/experiments/cmpc/keops_kmeans.py",
+      "sha256": "4f0153d2b67381428650916a23006dc0591f71703e192a1deb9e37da8c6fbf26"
+    },
+    {
+      "file": "third_party/CMPC_LICENSE",
+      "original": "/home/mjy/CMPC-main/LICENSE",
+      "sha256": "8b138e4b910d96ac9618fc23c755e56b54b08ff55712f9d47833488bfe9b4655"
+    },
+    {
+      "file": "configs/original/config_diffusion_fixed_condition_20261120.yaml",
+      "original": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/config_diffusion_fixed_condition_20261120.yaml",
+      "sha256": "b710419e3d6a58d18a110cd0d88835b67911646f12463ad954a7ec7140a0b9d3"
+    },
+    {
+      "file": "configs/original/config_diffusion_fixed_condition_arcface_20261120.yaml",
+      "original": "/home/mjy/CMPC-main/experiments/cmpc/diffusion/config_diffusion_fixed_condition_arcface_20261120.yaml",
+      "sha256": "9c1dc519248662e544698f07837b33d0f527ce8f08dfaf97d474c1427b89ea87"
+    },
+    {
+      "file": "src/evaluation/current/score_current.py",
+      "original": "/home/mjy/work_log/baseline_evaluation_20261207/current_comparison_20261207/score_current.py",
+      "sha256": "c60107b81e9bdf46e4c2c4333db68d0b66f701b0c54fbe1c3ef0311c6f9ad75a"
+    },
+    {
+      "file": "src/evaluation/current/score_base5.py",
+      "original": "/home/mjy/work_log/baseline_evaluation_20261207/current_comparison_20261207/score_base5.py",
+      "sha256": "5da4eeca4114b2f81e8945a368496f8190e65d74ddb77ae0ca693eb1f7fdbf8f"
+    },
+    {
+      "file": "src/evaluation/current/build_comparison.py",
+      "original": "/home/mjy/work_log/baseline_evaluation_20261207/current_comparison_20261207/build_comparison.py",
+      "sha256": "ca499b90ceb95422aaeda52782dc0e26782c9a419fb5d93c8b19c79891456a91"
+    },
+    {
+      "file": "src/evaluation/current/evaluate_attributes.py",
+      "original": "/home/mjy/work_log/baseline_evaluation_20261207/current_comparison_20261207/evaluate_attributes.py",
+      "sha256": "39c26264320e5a281daf724d3182f8ae3dff2e240359d41fde6ce14290a436e9"
+    },
+    {
+      "file": "src/evaluation/diagnostics/analyze_comparison.py",
+      "original": "/home/mjy/work_log/identity_finetune_analysis_20261205/analyze_comparison.py",
+      "sha256": "6485c2dc2574fe3cde0b2c6e72509b76206e0ff2f72b8c4a0bb55e9c22dc0e9b"
+    },
+    {
+      "file": "src/evaluation/diagnostics/prepare_cases.py",
+      "original": "/home/mjy/work_log/identity_finetune_analysis_20261205/prepare_cases.py",
+      "sha256": "84c4140ea7a46d86dbc2991516bf20ded5cd121425fdf86e54e523e772f47678"
+    },
+    {
+      "file": "src/evaluation/diagnostics/generate_comparison.py",
+      "original": "/home/mjy/work_log/identity_finetune_analysis_20261205/generate_comparison.py",
+      "sha256": "5cbf520287ec8d57501a9efa2b49335c1ff8c3c84f9be555eda9479e2e1323c9"
+    },
+    {
+      "file": "src/evaluation/quality/audit_assets.py",
+      "original": "/home/mjy/new_method/aris_assignment/experiments/cmpc_unet_quality_20261218/audit_assets.py",
+      "sha256": "d05c500715db256787d199a81b4aebec610d00a566a0941e5e33276c513662b9"
+    },
+    {
+      "file": "src/evaluation/quality/audit_source_split.py",
+      "original": "/home/mjy/new_method/aris_assignment/experiments/cmpc_unet_quality_20261218/audit_source_split.py",
+      "sha256": "676d3b75eea11edefdd7de06772f9759bb9ce95341a443455fc4ae2d5ada631f"
+    },
+    {
+      "file": "src/evaluation/quality/audit_voice2visage.py",
+      "original": "/home/mjy/new_method/aris_assignment/experiments/cmpc_unet_quality_20261218/audit_voice2visage.py",
+      "sha256": "82a5c43895c530d46a8a5a723dc51cd800d71e92377bd049950e30e7c7e8a16d"
+    },
+    {
+      "file": "src/evaluation/quality/build_report.py",
+      "original": "/home/mjy/new_method/aris_assignment/experiments/cmpc_unet_quality_20261218/build_report.py",
+      "sha256": "2df57f8ef2967acf7a56c59621a7f5dacc4c8c59a52dec57e48eefecfd265754"
+    },
+    {
+      "file": "src/evaluation/quality/compute_metrics.py",
+      "original": "/home/mjy/new_method/aris_assignment/experiments/cmpc_unet_quality_20261218/compute_metrics.py",
+      "sha256": "c26f62f3131cc1e35f86682feffd3645e9a6e6f9d19008bb4d32a319358ef914"
+    },
+    {
+      "file": "src/evaluation/quality/extract_quality_features.py",
+      "original": "/home/mjy/new_method/aris_assignment/experiments/cmpc_unet_quality_20261218/extract_quality_features.py",
+      "sha256": "0bc752bedde41e1b8a285b5243b37abad851f361614c4239f4025178db996e82"
+    },
+    {
+      "file": "src/evaluation/quality/native_fbank_audit.py",
+      "original": "/home/mjy/new_method/aris_assignment/experiments/cmpc_unet_quality_20261218/native_fbank_audit.py",
+      "sha256": "39ed4a501d6f7e0550cb9cac04a84e9c0fdac38b96785d86e60cb5923c1eeeb3"
+    },
+    {
+      "file": "src/evaluation/quality/plot_quality.py",
+      "original": "/home/mjy/new_method/aris_assignment/experiments/cmpc_unet_quality_20261218/plot_quality.py",
+      "sha256": "e7c1de9cc6c26268f0d212ffbd4675eae969ce6d29bd8d88d6fadd6506fe42cc"
+    },
+    {
+      "file": "src/evaluation/quality/prepare_audit.py",
+      "original": "/home/mjy/new_method/aris_assignment/experiments/cmpc_unet_quality_20261218/prepare_audit.py",
+      "sha256": "8c9f6f5c6772a87bedd15de9c59ffa80a5e8be37c986decaa55a3e2784d6bac0"
+    },
+    {
+      "file": "results/quality/metrics.json",
+      "original": "/home/mjy/new_method/aris_assignment/experiments/cmpc_unet_quality_20261218/metrics.json",
+      "sha256": "2cb137b57f6b5af22571842f92d23798c6ede21912efde05602dee741b0bcf00"
+    },
+    {
+      "file": "results/quality/protocol.json",
+      "original": "/home/mjy/new_method/aris_assignment/experiments/cmpc_unet_quality_20261218/protocol.json",
+      "sha256": "dc77bcd8e2c8810abc28deba4a568e4aa2594addb148ef0c0b91ebfe18fdb70d"
+    },
+    {
+      "file": "results/quality/source_filtered_sensitivity.json",
+      "original": "/home/mjy/new_method/aris_assignment/experiments/cmpc_unet_quality_20261218/source_filtered_sensitivity.json",
+      "sha256": "95688fc866a1e4a86a88b9079606c0cf56a6a099d9ebec464aa96fa6e04a5240"
+    },
+    {
+      "file": "results/quality/audio_repair_clarification.json",
+      "original": "/home/mjy/new_method/aris_assignment/experiments/cmpc_unet_quality_20261218/audio_repair_clarification.json",
+      "sha256": "98a6621f8b4ada6bd7d0af661099e23e4ccf53e908f1d715661691ea71ec9598"
+    },
+    {
+      "file": "results/quality/training_exposure_audit.json",
+      "original": "/home/mjy/new_method/aris_assignment/experiments/cmpc_unet_quality_20261218/training_exposure_audit.json",
+      "sha256": "4484d6921c814362cf424c3c8b087d448739c7c98fe2f67502e6eb42d8aba097"
+    },
+    {
+      "file": "results/quality/voice2visage_audit.json",
+      "original": "/home/mjy/new_method/aris_assignment/experiments/cmpc_unet_quality_20261218/voice2visage_audit.json",
+      "sha256": "7a2fdb23f8f95b8efc26082cad6edfbe8bd2ad97592b289b5bb2b268572a8df3"
+    },
+    {
+      "file": "results/comparison/comparison_summary.json",
+      "original": "/home/mjy/work_log/baseline_evaluation_20261207/current_comparison_20261207/comparison_summary.json",
+      "sha256": "40566537d2fd7511370c56981c4548c9b671e0fe513e92e5770d32d2803465c1"
+    },
+    {
+      "file": "results/diagnostics/comparison_metrics.json",
+      "original": "/home/mjy/work_log/identity_finetune_analysis_20261205/comparison_metrics.json",
+      "sha256": "70a81c0c39bc6db2484e6af0749b6c16955a0faf6598a816cf25ed031591b32c"
+    },
+    {
+      "file": "results/diagnostics/recognition_protocol.json",
+      "original": "/home/mjy/work_log/identity_finetune_analysis_20261205/recognition_protocol.json",
+      "sha256": "60bea29b21301430737ce7803b6d1078467982558eea53ae89fbf5f3970e1014"
+    },
+    {
+      "file": "results/diagnostics/selection_protocol.json",
+      "original": "/home/mjy/work_log/identity_finetune_analysis_20261205/selection_protocol.json",
+      "sha256": "d1abbcac9ad23b00a45bace5dadf74f98348c9483261cca5fe1c307998dd9391"
+    },
+    {
+      "file": "results/comparison/facepp_common.csv",
+      "original": "/home/mjy/new_method/aris_assignment/paper/preparation/input_snapshots/03_complete_models_common_comparison.csv",
+      "sha256": "0d8ffb5a4da3f3d41dbcdd01664ee02cf36bc126a5453aa5bbc8c38b3a1170f5"
+    },
+    {
+      "file": "src/paper_tables/gen_tables.py",
+      "original": "/home/mjy/new_method/aris_assignment/paper/scripts/gen_tables.py",
+      "sha256": "bba5c115e37204188cf9c18ef21c2eb74501c34bbb3bf304b4e1da6da7e0c05d"
+    },
+    {
+      "file": "src/paper_tables/gen_diagnostic_tables.py",
+      "original": "/home/mjy/new_method/aris_assignment/paper/scripts/gen_diagnostic_tables.py",
+      "sha256": "9b5ca4c620cc84d6284d1a4d8efcf829fe06ec0c754fb61f23dd09d73e2e8f49"
+    },
+    {
+      "file": "results/provenance/table_data.json",
+      "original": "/home/mjy/new_method/aris_assignment/paper/preparation/table_data.json",
+      "sha256": "ba8ce6abc5ec3aa570f8b5a00c336490e1f785b572c7a5d0699c41471949715f"
+    },
+    {
+      "file": "results/provenance/diagnostic_table_data.json",
+      "original": "/home/mjy/new_method/aris_assignment/paper/preparation/diagnostic_table_data.json",
+      "sha256": "f1835f3510ad45a13da3a195f6ec4d6fec084397835b82fcdab1e6e9ecb11fa0"
+    },
+    {
+      "file": "results/provenance/method_source_hashes.json",
+      "original": "/home/mjy/new_method/aris_assignment/paper/preparation/method_source_hashes.json",
+      "sha256": "fbf4083c51a83253f2016bfe306458e913b8f46478351be4fbd9a2ebe9022add"
+    },
+    {
+      "file": "results/provenance/qualitative_selection_manifest.json",
+      "original": "/home/mjy/new_method/aris_assignment/paper/figures/qualitative_selection_manifest.json",
+      "sha256": "1b7c6f9a33195968f0e6824c8cb60ab0bc983f51b03d9f1aacbed0649a82fca0"
+    }
+  ],
+  "runtime_validation": false,
+  "new_experiments": false,
+  "public_github_url": null,
+  "publication_authorized": false,
+  "availability": "External data/weights/features required; original paths need adaptation; historical replay incomplete"
+}

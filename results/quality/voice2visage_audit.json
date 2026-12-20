@@ -1,0 +1,34 @@
+{
+  "samples": 10413,
+  "prepared_manifest": "/home/mjy/CMPC-main/experiments/cmpc/v2v_test/prepared_manifest.csv",
+  "frontend": "/home/mjy/Voice2Visage-Deciphering-Faces-from-Voices-main/Voice2Visage/audioIDEmoMask2image_onefile.py",
+  "frontend_sha256": "483bf15b5407791494b636b3e529bcdec48a7996d3b0f026e63f1acb4df81164",
+  "full_wav_frame_counts_match_canonical_decoded_lengths": true,
+  "assumed_timing": "int(frame_index)//25 then 98 fbank frames per second; actual source fps not used by this frontend",
+  "source_fps_distribution": {
+    "25.0": 10413
+  },
+  "start_delta_ms": {
+    "min": -1940.0,
+    "median": 0.0,
+    "max": 0.0,
+    "mean": -160.7772976087583
+  },
+  "end_delta_ms": {
+    "min": -1925.0,
+    "median": -9.0,
+    "max": 15.0,
+    "mean": -151.65667915106118
+  },
+  "support_iou": {
+    "min": 0.45254957507082155,
+    "median": 0.997078870496592,
+    "max": 0.9998022151898734,
+    "mean": 0.9447137151944639
+  },
+  "absolute_start_delta_over_100ms": 2990,
+  "absolute_start_delta_over_500ms": 1456,
+  "emotion": "Additional frame-level emotion2vec features from full source recording, reduced over a native 50-frame time slice. Not the same canonical PCM contract.",
+  "sampling": "Existing V2V outputs use 50 DDIM steps eta=1; local diffusion outputs use 100 DDIM steps eta=0.",
+  "verdict": "Supplementary native-protocol transfer reference; not an equal-audible-window or equal-sampling-budget baseline. No regeneration performed."
+}
